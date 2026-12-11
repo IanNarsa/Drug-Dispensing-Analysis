@@ -1,0 +1,1001 @@
+transaction_id,drug_name,date,quantity_out,prescription_id,destination
+DS-0001,Paracetamol 500mg,2024-01-24 21:47:39,26,RX-8098,ICU
+DS-0002,Paracetamol 500mg,2023-10-08 20:20:22,8,RX-8715,Poliklinik Penyakit Dalam
+DS-0003,Ciprofloxacin 500mg,2024-03-24 16:22:16,27,RX-2843,Apotek Rawat Jalan
+DS-0004,Metformin 500mg,2025-04-02 08:07:05,10,RX-4648,ICU
+DS-0005,Paracetamol 500mg,2024-11-12 17:45:40,16,RX-6979,Poliklinik Bedah
+DS-0006,Ciprofloxacin 500mg,2025-04-08 06:07:03,16,RX-3084,IGD
+DS-0007,Diazepam 5mg,2023-11-27 09:38:17,20,RX-4223,Rawat Inap
+DS-0008,Insulin Glargine,2023-06-20 13:43:45,25,RX-7587,Apotek Rawat Jalan
+DS-0009,Omeprazole 20mg,2025-05-04 00:33:43,23,RX-8816,Poliklinik Anak
+DS-0010,Paracetamol 500mg,2024-08-23 00:20:10,27,RX-3176,Poliklinik Umum
+DS-0011,Ciprofloxacin 500mg,2025-01-19 05:21:56,17,RX-3448,Poliklinik Bedah
+DS-0012,Metronidazole 500mg,2024-12-07 10:40:59,18,RX-4539,Poliklinik Penyakit Dalam
+DS-0013,Salbutamol Inhaler,2024-10-24 14:43:24,1,RX-1818,Poliklinik Anak
+DS-0014,Metformin 500mg,2023-07-11 02:30:41,21,RX-5427,Apotek Rawat Jalan
+DS-0015,Ciprofloxacin 500mg,2024-11-07 01:32:10,8,RX-3726,Poliklinik Anak
+DS-0016,Ciprofloxacin 500mg,2023-10-06 19:32:22,17,RX-7526,Poliklinik Kandungan
+DS-0017,Diazepam 5mg,2025-05-06 15:56:07,29,RX-8305,ICU
+DS-0018,Insulin Glargine,2024-09-10 23:35:39,30,RX-8441,Poliklinik Bedah
+DS-0019,Insulin Glargine,2023-10-08 05:24:01,14,RX-5324,Poliklinik Kandungan
+DS-0020,Diazepam 5mg,2023-10-28 03:06:56,29,RX-1634,Poliklinik Umum
+DS-0021,Ciprofloxacin 500mg,2025-02-27 22:44:54,10,RX-2435,Poliklinik Kandungan
+DS-0022,Omeprazole 20mg,2024-12-29 07:34:07,24,RX-8223,ICU
+DS-0023,Metronidazole 500mg,2023-12-03 14:32:33,11,RX-6160,Poliklinik Umum
+DS-0024,Diazepam 5mg,2024-12-28 18:39:11,24,RX-2119,Poliklinik Anak
+DS-0025,Ciprofloxacin 500mg,2025-01-27 18:57:46,6,RX-1688,Poliklinik Kandungan
+DS-0026,Ciprofloxacin 500mg,2025-05-22 06:11:24,30,RX-2479,Poliklinik Anak
+DS-0027,Ciprofloxacin 500mg,2025-04-24 09:12:37,2,RX-4041,IGD
+DS-0028,Diazepam 5mg,2023-08-14 12:10:58,4,RX-4545,Apotek Rawat Jalan
+DS-0029,Metformin 500mg,2025-06-09 13:59:57,26,RX-6948,Rawat Inap
+DS-0030,Ciprofloxacin 500mg,2024-05-26 02:43:52,15,RX-5901,Poliklinik Penyakit Dalam
+DS-0031,Salbutamol Inhaler,2024-04-02 14:24:24,5,RX-5674,Poliklinik Umum
+DS-0032,Losartan 50mg,2024-05-04 10:52:28,4,RX-6224,Rawat Inap
+DS-0033,Metformin 500mg,2023-10-11 13:04:51,27,RX-8300,IGD
+DS-0034,Salbutamol Inhaler,2024-08-28 06:24:25,4,RX-4044,Poliklinik Penyakit Dalam
+DS-0035,Metformin 500mg,2024-06-20 00:26:58,13,RX-9828,IGD
+DS-0036,Omeprazole 20mg,2023-07-08 04:04:49,3,RX-8865,Poliklinik Bedah
+DS-0037,Salbutamol Inhaler,2025-04-09 21:20:24,1,RX-6035,IGD
+DS-0038,Salbutamol Inhaler,2025-03-17 09:53:43,1,RX-1971,Poliklinik Kandungan
+DS-0039,Metronidazole 500mg,2024-11-25 14:38:14,28,RX-5079,Rawat Inap
+DS-0040,Paracetamol 500mg,2025-03-30 13:35:44,6,RX-5492,Poliklinik Umum
+DS-0041,Losartan 50mg,2024-12-16 14:24:13,17,RX-4767,IGD
+DS-0042,Atorvastatin 20mg,2024-02-04 08:03:47,26,RX-5032,Poliklinik Kandungan
+DS-0043,Metronidazole 500mg,2024-05-12 01:57:14,2,RX-8132,Poliklinik Bedah
+DS-0044,Salbutamol Inhaler,2023-08-22 08:31:15,3,RX-2586,Poliklinik Bedah
+DS-0045,Losartan 50mg,2024-05-17 21:56:40,7,RX-7411,Poliklinik Anak
+DS-0046,Diazepam 5mg,2024-08-16 05:04:37,16,RX-7974,Poliklinik Penyakit Dalam
+DS-0047,Furosemide 40mg,2024-12-21 00:53:19,5,RX-3194,Poliklinik Anak
+DS-0048,Furosemide 40mg,2024-02-24 16:29:42,26,RX-2262,Poliklinik Bedah
+DS-0049,Insulin Glargine,2024-12-14 01:57:59,12,RX-2998,IGD
+DS-0050,Metronidazole 500mg,2025-04-17 19:52:59,29,RX-9225,Rawat Inap
+DS-0051,Ciprofloxacin 500mg,2025-01-11 12:50:35,19,RX-3265,Rawat Inap
+DS-0052,Metformin 500mg,2024-01-28 20:09:40,21,RX-3695,Poliklinik Anak
+DS-0053,Metformin 500mg,2025-05-25 18:44:06,11,RX-3209,Poliklinik Penyakit Dalam
+DS-0054,Ciprofloxacin 500mg,2024-05-02 00:42:34,4,RX-5941,Rawat Inap
+DS-0055,Metformin 500mg,2024-10-17 21:24:36,23,RX-3451,Poliklinik Anak
+DS-0056,Atorvastatin 20mg,2023-06-20 19:21:29,24,RX-2453,Poliklinik Kandungan
+DS-0057,Atorvastatin 20mg,2024-08-02 00:07:23,26,RX-2328,IGD
+DS-0058,Paracetamol 500mg,2023-10-15 11:38:04,5,RX-3643,Poliklinik Umum
+DS-0059,Furosemide 40mg,2024-09-25 04:32:51,13,RX-1421,Apotek Rawat Jalan
+DS-0060,Omeprazole 20mg,2024-06-04 01:06:30,7,RX-8101,Poliklinik Kandungan
+DS-0061,Insulin Glargine,2023-07-14 12:04:08,9,RX-5646,Rawat Inap
+DS-0062,Losartan 50mg,2024-04-30 07:26:00,14,RX-7518,ICU
+DS-0063,Omeprazole 20mg,2025-01-02 04:19:23,30,RX-8389,Poliklinik Bedah
+DS-0064,Paracetamol 500mg,2023-09-04 12:04:58,29,RX-1637,Poliklinik Bedah
+DS-0065,Insulin Glargine,2024-01-21 18:47:34,12,RX-3096,Poliklinik Umum
+DS-0066,Omeprazole 20mg,2024-04-15 02:45:32,6,RX-1586,Poliklinik Penyakit Dalam
+DS-0067,Furosemide 40mg,2025-05-05 09:31:58,6,RX-6291,Poliklinik Umum
+DS-0068,Metronidazole 500mg,2024-10-24 07:58:54,12,RX-9070,Apotek Rawat Jalan
+DS-0069,Atorvastatin 20mg,2023-08-25 20:29:43,13,RX-3068,Poliklinik Umum
+DS-0070,Omeprazole 20mg,2025-01-25 08:00:27,9,RX-7191,ICU
+DS-0071,Ciprofloxacin 500mg,2025-01-13 14:53:10,19,RX-1413,Poliklinik Penyakit Dalam
+DS-0072,Atorvastatin 20mg,2024-10-30 06:00:20,16,RX-4198,Poliklinik Umum
+DS-0073,Metronidazole 500mg,2024-05-26 11:58:50,5,RX-4191,Poliklinik Penyakit Dalam
+DS-0074,Metronidazole 500mg,2023-07-10 03:17:24,26,RX-7831,Poliklinik Anak
+DS-0075,Paracetamol 500mg,2024-06-27 02:22:53,16,RX-1470,Poliklinik Kandungan
+DS-0076,Salbutamol Inhaler,2024-03-22 03:32:57,1,RX-2611,Poliklinik Kandungan
+DS-0077,Losartan 50mg,2025-03-26 21:16:12,8,RX-9119,Poliklinik Umum
+DS-0078,Metronidazole 500mg,2023-12-16 15:14:37,4,RX-5793,Poliklinik Bedah
+DS-0079,Atorvastatin 20mg,2025-03-30 22:12:06,8,RX-4991,IGD
+DS-0080,Metformin 500mg,2024-09-17 10:38:42,15,RX-2269,Rawat Inap
+DS-0081,Losartan 50mg,2025-05-22 07:31:47,6,RX-2319,Poliklinik Penyakit Dalam
+DS-0082,Atorvastatin 20mg,2023-08-31 09:57:57,6,RX-6120,Poliklinik Penyakit Dalam
+DS-0083,Insulin Glargine,2024-11-17 06:40:03,16,RX-2905,IGD
+DS-0084,Losartan 50mg,2024-04-28 23:30:23,17,RX-8678,ICU
+DS-0085,Salbutamol Inhaler,2024-01-27 12:55:10,4,RX-9094,ICU
+DS-0086,Metformin 500mg,2023-12-30 10:30:43,2,RX-9868,Poliklinik Anak
+DS-0087,Diazepam 5mg,2024-07-10 10:26:22,13,RX-8431,Apotek Rawat Jalan
+DS-0088,Atorvastatin 20mg,2023-07-03 15:40:20,28,RX-8979,Poliklinik Penyakit Dalam
+DS-0089,Metformin 500mg,2024-12-06 16:40:28,12,RX-6684,IGD
+DS-0090,Omeprazole 20mg,2023-10-13 21:53:30,17,RX-6090,Poliklinik Bedah
+DS-0091,Insulin Glargine,2025-01-17 04:04:18,4,RX-1155,Apotek Rawat Jalan
+DS-0092,Diazepam 5mg,2024-01-17 21:00:25,14,RX-7221,ICU
+DS-0093,Salbutamol Inhaler,2025-04-17 19:28:02,4,RX-2215,Rawat Inap
+DS-0094,Losartan 50mg,2023-09-23 10:37:46,24,RX-7293,Poliklinik Anak
+DS-0095,Diazepam 5mg,2023-10-12 00:38:47,2,RX-7840,Apotek Rawat Jalan
+DS-0096,Losartan 50mg,2024-09-18 21:03:30,1,RX-6908,Apotek Rawat Jalan
+DS-0097,Atorvastatin 20mg,2024-02-03 16:53:29,29,RX-2012,IGD
+DS-0098,Salbutamol Inhaler,2025-05-23 04:36:52,1,RX-6859,Rawat Inap
+DS-0099,Paracetamol 500mg,2024-05-17 11:13:16,6,RX-5229,Poliklinik Bedah
+DS-0100,Salbutamol Inhaler,2023-07-12 12:07:55,5,RX-4231,Poliklinik Umum
+DS-0101,Metronidazole 500mg,2025-04-18 22:42:25,3,RX-8396,IGD
+DS-0102,Salbutamol Inhaler,2024-11-16 19:09:38,2,RX-2412,Poliklinik Anak
+DS-0103,Metformin 500mg,2023-10-23 18:46:54,26,RX-5214,Poliklinik Umum
+DS-0104,Salbutamol Inhaler,2025-02-17 11:18:19,2,RX-2703,Poliklinik Penyakit Dalam
+DS-0105,Ciprofloxacin 500mg,2024-09-19 15:53:29,16,RX-8415,Poliklinik Anak
+DS-0106,Salbutamol Inhaler,2024-09-10 16:23:45,5,RX-1552,Poliklinik Umum
+DS-0107,Insulin Glargine,2024-10-18 07:06:17,11,RX-5828,Poliklinik Umum
+DS-0108,Omeprazole 20mg,2023-06-25 00:44:28,9,RX-9913,Apotek Rawat Jalan
+DS-0109,Amoxicillin 500mg,2024-03-16 09:20:37,1,RX-7598,IGD
+DS-0110,Metformin 500mg,2024-07-28 09:59:17,1,RX-4744,Apotek Rawat Jalan
+DS-0111,Omeprazole 20mg,2023-08-26 19:40:28,23,RX-6464,ICU
+DS-0112,Ciprofloxacin 500mg,2023-10-10 11:34:52,8,RX-7110,IGD
+DS-0113,Losartan 50mg,2024-03-31 13:13:39,26,RX-2995,IGD
+DS-0114,Metformin 500mg,2025-01-15 16:32:18,28,RX-6362,ICU
+DS-0115,Amoxicillin 500mg,2023-07-25 08:42:14,24,RX-1017,Poliklinik Umum
+DS-0116,Atorvastatin 20mg,2024-11-20 05:23:40,8,RX-1381,ICU
+DS-0117,Furosemide 40mg,2025-03-29 00:47:34,16,RX-4515,Poliklinik Anak
+DS-0118,Amoxicillin 500mg,2024-10-15 22:27:18,6,RX-5641,Poliklinik Umum
+DS-0119,Metformin 500mg,2025-02-01 02:48:24,26,RX-4508,IGD
+DS-0120,Insulin Glargine,2023-12-26 12:22:02,30,RX-3188,Poliklinik Umum
+DS-0121,Salbutamol Inhaler,2023-08-29 22:56:32,4,RX-6148,ICU
+DS-0122,Metformin 500mg,2023-08-03 12:27:38,10,RX-2161,Poliklinik Penyakit Dalam
+DS-0123,Metformin 500mg,2025-05-07 09:54:58,11,RX-5753,Poliklinik Umum
+DS-0124,Amoxicillin 500mg,2024-06-05 07:50:27,16,RX-7847,Rawat Inap
+DS-0125,Atorvastatin 20mg,2023-12-25 01:22:38,25,RX-9394,Poliklinik Bedah
+DS-0126,Insulin Glargine,2024-02-06 02:11:37,8,RX-6204,Poliklinik Bedah
+DS-0127,Atorvastatin 20mg,2024-04-01 14:15:30,17,RX-2378,Poliklinik Anak
+DS-0128,Ciprofloxacin 500mg,2025-02-01 17:21:04,25,RX-6596,IGD
+DS-0129,Atorvastatin 20mg,2024-04-09 18:32:10,15,RX-7722,Poliklinik Penyakit Dalam
+DS-0130,Diazepam 5mg,2025-02-28 14:58:54,24,RX-7181,ICU
+DS-0131,Losartan 50mg,2025-05-09 16:33:07,25,RX-8702,IGD
+DS-0132,Paracetamol 500mg,2024-05-29 13:02:24,25,RX-2226,Rawat Inap
+DS-0133,Metronidazole 500mg,2024-03-26 10:05:25,11,RX-5718,Apotek Rawat Jalan
+DS-0134,Ciprofloxacin 500mg,2023-09-01 23:58:39,20,RX-5571,Rawat Inap
+DS-0135,Insulin Glargine,2025-05-22 10:08:41,10,RX-6525,Apotek Rawat Jalan
+DS-0136,Metformin 500mg,2024-05-07 04:28:55,2,RX-8365,Poliklinik Umum
+DS-0137,Insulin Glargine,2024-07-26 23:39:44,21,RX-5369,ICU
+DS-0138,Salbutamol Inhaler,2024-02-25 11:00:51,1,RX-6356,Apotek Rawat Jalan
+DS-0139,Atorvastatin 20mg,2025-04-08 11:50:59,23,RX-2286,ICU
+DS-0140,Diazepam 5mg,2024-07-04 10:28:56,18,RX-9351,IGD
+DS-0141,Atorvastatin 20mg,2024-03-30 22:38:19,13,RX-1532,Apotek Rawat Jalan
+DS-0142,Paracetamol 500mg,2023-08-31 03:22:28,30,RX-7855,Poliklinik Penyakit Dalam
+DS-0143,Insulin Glargine,2023-09-12 17:00:39,22,RX-7314,Poliklinik Umum
+DS-0144,Amoxicillin 500mg,2023-12-31 06:52:41,17,RX-4911,IGD
+DS-0145,Furosemide 40mg,2023-08-19 03:56:13,3,RX-6185,Poliklinik Bedah
+DS-0146,Insulin Glargine,2024-12-20 07:52:40,9,RX-3495,Poliklinik Bedah
+DS-0147,Paracetamol 500mg,2025-04-06 15:15:32,28,RX-3224,Poliklinik Umum
+DS-0148,Insulin Glargine,2025-02-14 19:01:28,11,RX-1863,ICU
+DS-0149,Ciprofloxacin 500mg,2024-03-15 01:37:43,23,RX-4394,Poliklinik Umum
+DS-0150,Salbutamol Inhaler,2023-06-28 16:46:16,2,RX-8507,Poliklinik Umum
+DS-0151,Metronidazole 500mg,2023-11-11 17:32:26,20,RX-4393,Poliklinik Anak
+DS-0152,Paracetamol 500mg,2024-11-27 21:22:30,15,RX-4799,IGD
+DS-0153,Metformin 500mg,2023-06-21 22:38:34,9,RX-4496,Poliklinik Anak
+DS-0154,Ciprofloxacin 500mg,2024-03-24 06:53:02,26,RX-8268,Poliklinik Umum
+DS-0155,Insulin Glargine,2024-03-20 10:28:33,3,RX-2311,ICU
+DS-0156,Diazepam 5mg,2024-01-25 14:23:52,7,RX-2807,Poliklinik Bedah
+DS-0157,Metronidazole 500mg,2025-01-14 04:37:13,11,RX-4534,Poliklinik Kandungan
+DS-0158,Furosemide 40mg,2023-11-16 23:53:00,28,RX-2073,Poliklinik Penyakit Dalam
+DS-0159,Insulin Glargine,2023-09-09 22:03:29,12,RX-2916,Apotek Rawat Jalan
+DS-0160,Furosemide 40mg,2025-05-16 02:44:00,1,RX-5670,ICU
+DS-0161,Metronidazole 500mg,2023-08-02 08:16:04,4,RX-6529,Poliklinik Umum
+DS-0162,Diazepam 5mg,2025-02-12 05:08:19,19,RX-1923,Rawat Inap
+DS-0163,Diazepam 5mg,2024-08-17 12:18:10,28,RX-6024,Poliklinik Anak
+DS-0164,Furosemide 40mg,2025-05-10 06:43:31,28,RX-6382,Poliklinik Kandungan
+DS-0165,Insulin Glargine,2024-06-27 12:34:15,23,RX-4878,IGD
+DS-0166,Metformin 500mg,2023-10-19 13:49:41,12,RX-9910,ICU
+DS-0167,Diazepam 5mg,2025-01-02 19:41:08,25,RX-4576,IGD
+DS-0168,Paracetamol 500mg,2024-02-26 23:28:24,28,RX-4219,Poliklinik Umum
+DS-0169,Metronidazole 500mg,2025-03-20 16:28:22,12,RX-6409,Apotek Rawat Jalan
+DS-0170,Metformin 500mg,2024-05-16 17:12:47,25,RX-6938,Rawat Inap
+DS-0171,Insulin Glargine,2023-12-09 01:32:34,30,RX-4034,Apotek Rawat Jalan
+DS-0172,Insulin Glargine,2025-03-04 10:48:41,30,RX-9316,Poliklinik Anak
+DS-0173,Ciprofloxacin 500mg,2025-06-03 16:37:07,19,RX-9604,IGD
+DS-0174,Furosemide 40mg,2024-06-14 15:03:09,3,RX-1999,Poliklinik Anak
+DS-0175,Losartan 50mg,2023-06-16 10:13:06,11,RX-3665,Poliklinik Kandungan
+DS-0176,Atorvastatin 20mg,2024-08-24 04:06:57,1,RX-2175,Poliklinik Umum
+DS-0177,Omeprazole 20mg,2025-03-07 20:51:46,11,RX-3946,Poliklinik Bedah
+DS-0178,Losartan 50mg,2023-12-04 01:32:26,24,RX-2731,Poliklinik Kandungan
+DS-0179,Omeprazole 20mg,2025-05-20 15:39:01,5,RX-8148,Poliklinik Umum
+DS-0180,Salbutamol Inhaler,2023-06-18 01:30:57,1,RX-4439,Poliklinik Anak
+DS-0181,Ciprofloxacin 500mg,2025-05-22 18:32:44,14,RX-7054,Poliklinik Bedah
+DS-0182,Atorvastatin 20mg,2024-01-28 16:21:34,14,RX-1768,ICU
+DS-0183,Losartan 50mg,2023-12-07 22:52:44,9,RX-8091,Rawat Inap
+DS-0184,Salbutamol Inhaler,2024-11-13 10:51:08,1,RX-7681,Poliklinik Bedah
+DS-0185,Diazepam 5mg,2023-06-17 08:04:47,8,RX-6034,Poliklinik Bedah
+DS-0186,Omeprazole 20mg,2024-03-07 07:12:56,2,RX-1157,Poliklinik Kandungan
+DS-0187,Ciprofloxacin 500mg,2025-04-10 22:40:33,22,RX-5778,Poliklinik Penyakit Dalam
+DS-0188,Furosemide 40mg,2024-02-29 22:19:33,27,RX-8782,Apotek Rawat Jalan
+DS-0189,Ciprofloxacin 500mg,2025-03-10 19:41:24,14,RX-2680,Poliklinik Umum
+DS-0190,Salbutamol Inhaler,2024-07-18 04:13:08,4,RX-6104,Poliklinik Penyakit Dalam
+DS-0191,Furosemide 40mg,2023-07-01 23:25:17,2,RX-6767,Poliklinik Penyakit Dalam
+DS-0192,Insulin Glargine,2024-03-02 09:24:52,25,RX-9281,Poliklinik Umum
+DS-0193,Insulin Glargine,2023-08-06 08:14:42,10,RX-1434,Poliklinik Umum
+DS-0194,Omeprazole 20mg,2023-12-03 14:35:09,30,RX-6932,IGD
+DS-0195,Amoxicillin 500mg,2024-10-01 06:44:48,7,RX-2204,ICU
+DS-0196,Metronidazole 500mg,2024-05-15 20:45:52,12,RX-3110,Poliklinik Umum
+DS-0197,Furosemide 40mg,2024-06-01 06:28:49,19,RX-2384,Poliklinik Penyakit Dalam
+DS-0198,Amoxicillin 500mg,2024-07-04 09:33:37,13,RX-5833,Poliklinik Kandungan
+DS-0199,Losartan 50mg,2024-12-20 09:23:00,5,RX-8680,IGD
+DS-0200,Furosemide 40mg,2024-12-16 07:46:07,9,RX-8419,Poliklinik Penyakit Dalam
+DS-0201,Insulin Glargine,2023-06-28 12:07:25,3,RX-2949,Poliklinik Bedah
+DS-0202,Atorvastatin 20mg,2025-04-23 05:12:37,29,RX-6045,Poliklinik Bedah
+DS-0203,Atorvastatin 20mg,2025-03-14 14:00:30,28,RX-7191,Poliklinik Umum
+DS-0204,Metronidazole 500mg,2025-01-01 18:09:29,13,RX-3742,Poliklinik Bedah
+DS-0205,Omeprazole 20mg,2024-06-22 08:53:23,16,RX-6609,Poliklinik Bedah
+DS-0206,Paracetamol 500mg,2024-01-15 00:03:11,15,RX-1828,Poliklinik Umum
+DS-0207,Ciprofloxacin 500mg,2024-06-09 16:42:11,18,RX-7021,Apotek Rawat Jalan
+DS-0208,Insulin Glargine,2024-10-01 03:22:49,9,RX-8147,Rawat Inap
+DS-0209,Insulin Glargine,2024-06-01 19:01:59,14,RX-4250,Poliklinik Bedah
+DS-0210,Insulin Glargine,2024-12-31 13:50:03,21,RX-1598,Poliklinik Umum
+DS-0211,Metformin 500mg,2023-12-20 00:58:01,4,RX-7693,Poliklinik Umum
+DS-0212,Diazepam 5mg,2024-06-01 13:18:39,5,RX-1369,Poliklinik Umum
+DS-0213,Insulin Glargine,2024-05-21 21:21:33,19,RX-3832,Apotek Rawat Jalan
+DS-0214,Ciprofloxacin 500mg,2025-05-31 23:43:26,6,RX-6441,Poliklinik Penyakit Dalam
+DS-0215,Amoxicillin 500mg,2023-10-25 00:14:52,22,RX-6539,Poliklinik Anak
+DS-0216,Losartan 50mg,2024-08-31 07:43:50,21,RX-6741,Rawat Inap
+DS-0217,Metformin 500mg,2023-07-29 06:07:38,28,RX-6590,Poliklinik Kandungan
+DS-0218,Omeprazole 20mg,2024-09-22 23:04:31,14,RX-8971,Apotek Rawat Jalan
+DS-0219,Furosemide 40mg,2024-01-13 10:45:41,23,RX-1312,ICU
+DS-0220,Amoxicillin 500mg,2024-08-26 12:16:20,28,RX-7398,IGD
+DS-0221,Metronidazole 500mg,2023-12-20 09:21:22,25,RX-4471,Poliklinik Penyakit Dalam
+DS-0222,Omeprazole 20mg,2024-04-28 12:27:58,25,RX-3097,IGD
+DS-0223,Furosemide 40mg,2023-10-07 08:39:45,23,RX-4166,ICU
+DS-0224,Metronidazole 500mg,2023-07-18 02:25:03,13,RX-9568,Rawat Inap
+DS-0225,Metformin 500mg,2025-02-22 01:13:39,1,RX-4046,Poliklinik Bedah
+DS-0226,Paracetamol 500mg,2023-08-04 21:23:35,28,RX-6648,Poliklinik Kandungan
+DS-0227,Ciprofloxacin 500mg,2024-12-04 08:15:25,18,RX-3476,Poliklinik Anak
+DS-0228,Metformin 500mg,2024-03-18 02:02:02,11,RX-3694,Poliklinik Anak
+DS-0229,Paracetamol 500mg,2023-07-07 10:19:23,3,RX-8448,IGD
+DS-0230,Atorvastatin 20mg,2023-06-15 19:56:48,17,RX-4243,Rawat Inap
+DS-0231,Metformin 500mg,2023-07-16 23:05:07,5,RX-2118,ICU
+DS-0232,Furosemide 40mg,2025-03-22 05:27:16,13,RX-5528,Poliklinik Penyakit Dalam
+DS-0233,Metronidazole 500mg,2024-04-16 15:19:58,14,RX-4910,Poliklinik Umum
+DS-0234,Losartan 50mg,2023-10-10 09:09:18,10,RX-1796,Rawat Inap
+DS-0235,Salbutamol Inhaler,2024-12-12 09:36:27,5,RX-4802,IGD
+DS-0236,Diazepam 5mg,2024-03-17 22:06:25,25,RX-7980,Poliklinik Bedah
+DS-0237,Insulin Glargine,2024-03-17 11:05:06,21,RX-6040,Apotek Rawat Jalan
+DS-0238,Losartan 50mg,2025-01-03 17:10:00,7,RX-2590,Rawat Inap
+DS-0239,Salbutamol Inhaler,2023-12-14 18:10:06,2,RX-2925,Apotek Rawat Jalan
+DS-0240,Losartan 50mg,2025-05-26 18:13:50,4,RX-8906,Apotek Rawat Jalan
+DS-0241,Ciprofloxacin 500mg,2024-03-03 11:55:56,30,RX-9432,Poliklinik Bedah
+DS-0242,Metronidazole 500mg,2024-03-15 13:47:23,1,RX-5915,Poliklinik Bedah
+DS-0243,Losartan 50mg,2024-05-16 21:57:58,27,RX-3676,Poliklinik Bedah
+DS-0244,Atorvastatin 20mg,2025-04-01 20:53:54,27,RX-3686,Apotek Rawat Jalan
+DS-0245,Amoxicillin 500mg,2024-06-04 19:00:29,25,RX-1550,Poliklinik Bedah
+DS-0246,Salbutamol Inhaler,2024-05-06 07:47:32,2,RX-5480,Apotek Rawat Jalan
+DS-0247,Paracetamol 500mg,2024-02-09 08:39:56,18,RX-2827,Apotek Rawat Jalan
+DS-0248,Omeprazole 20mg,2025-04-12 02:54:03,28,RX-8718,Poliklinik Kandungan
+DS-0249,Metronidazole 500mg,2024-08-25 22:15:18,9,RX-8713,Rawat Inap
+DS-0250,Salbutamol Inhaler,2023-06-16 18:48:10,2,RX-8488,Poliklinik Anak
+DS-0251,Omeprazole 20mg,2025-04-22 23:53:56,18,RX-7565,ICU
+DS-0252,Paracetamol 500mg,2024-12-13 09:32:28,20,RX-8251,Apotek Rawat Jalan
+DS-0253,Diazepam 5mg,2024-08-11 08:28:48,26,RX-5737,Poliklinik Penyakit Dalam
+DS-0254,Losartan 50mg,2025-03-06 08:09:14,16,RX-6543,Poliklinik Kandungan
+DS-0255,Diazepam 5mg,2024-12-28 00:33:18,24,RX-7339,Poliklinik Umum
+DS-0256,Metformin 500mg,2025-04-13 15:29:19,24,RX-8602,Rawat Inap
+DS-0257,Insulin Glargine,2024-03-06 09:01:31,4,RX-6596,Poliklinik Kandungan
+DS-0258,Omeprazole 20mg,2023-10-21 04:18:39,17,RX-1271,Poliklinik Bedah
+DS-0259,Ciprofloxacin 500mg,2024-02-02 03:50:18,27,RX-7416,Poliklinik Bedah
+DS-0260,Amoxicillin 500mg,2024-01-11 06:43:26,14,RX-4962,Rawat Inap
+DS-0261,Paracetamol 500mg,2024-06-24 19:43:25,21,RX-1627,Rawat Inap
+DS-0262,Losartan 50mg,2024-05-26 16:19:40,18,RX-1817,Poliklinik Kandungan
+DS-0263,Amoxicillin 500mg,2025-03-07 06:29:02,21,RX-4107,Apotek Rawat Jalan
+DS-0264,Losartan 50mg,2024-02-12 08:08:29,25,RX-9854,Poliklinik Kandungan
+DS-0265,Salbutamol Inhaler,2023-10-09 12:41:55,2,RX-2908,Poliklinik Penyakit Dalam
+DS-0266,Diazepam 5mg,2023-10-05 09:44:56,8,RX-3231,Poliklinik Anak
+DS-0267,Insulin Glargine,2025-03-18 23:06:45,9,RX-1516,Poliklinik Bedah
+DS-0268,Omeprazole 20mg,2024-04-28 23:55:54,15,RX-7254,Poliklinik Umum
+DS-0269,Insulin Glargine,2024-05-31 07:17:20,20,RX-2535,IGD
+DS-0270,Atorvastatin 20mg,2025-03-10 21:40:45,15,RX-8454,Apotek Rawat Jalan
+DS-0271,Diazepam 5mg,2024-04-09 22:59:13,5,RX-5581,Poliklinik Umum
+DS-0272,Atorvastatin 20mg,2024-02-27 12:44:48,4,RX-9514,Poliklinik Penyakit Dalam
+DS-0273,Omeprazole 20mg,2024-12-19 08:32:36,26,RX-6369,Poliklinik Anak
+DS-0274,Metformin 500mg,2024-03-27 11:07:35,22,RX-6911,Poliklinik Kandungan
+DS-0275,Ciprofloxacin 500mg,2024-05-27 09:25:43,29,RX-3096,Poliklinik Kandungan
+DS-0276,Paracetamol 500mg,2024-02-06 20:04:25,12,RX-9326,IGD
+DS-0277,Paracetamol 500mg,2024-11-04 19:27:30,5,RX-3773,Poliklinik Umum
+DS-0278,Metformin 500mg,2023-09-04 09:03:53,11,RX-4766,Poliklinik Bedah
+DS-0279,Metformin 500mg,2024-07-30 04:11:16,14,RX-5608,Apotek Rawat Jalan
+DS-0280,Furosemide 40mg,2025-03-06 11:23:14,22,RX-4624,Rawat Inap
+DS-0281,Metformin 500mg,2024-08-05 03:15:16,20,RX-3551,IGD
+DS-0282,Paracetamol 500mg,2024-05-02 21:40:52,2,RX-5294,Poliklinik Bedah
+DS-0283,Insulin Glargine,2024-06-02 18:10:50,22,RX-2411,Poliklinik Umum
+DS-0284,Metronidazole 500mg,2024-05-08 12:17:14,11,RX-3227,IGD
+DS-0285,Diazepam 5mg,2023-06-30 22:46:28,12,RX-1060,Poliklinik Bedah
+DS-0286,Salbutamol Inhaler,2024-11-11 06:34:46,1,RX-8085,Poliklinik Bedah
+DS-0287,Omeprazole 20mg,2024-01-06 19:32:12,27,RX-2492,Poliklinik Umum
+DS-0288,Paracetamol 500mg,2024-10-19 04:13:15,13,RX-3027,Poliklinik Bedah
+DS-0289,Ciprofloxacin 500mg,2023-08-21 01:08:36,29,RX-1201,IGD
+DS-0290,Ciprofloxacin 500mg,2025-05-23 02:53:18,5,RX-7684,Apotek Rawat Jalan
+DS-0291,Ciprofloxacin 500mg,2025-02-06 11:22:34,14,RX-6098,IGD
+DS-0292,Metronidazole 500mg,2023-12-10 23:43:14,2,RX-3320,Poliklinik Anak
+DS-0293,Amoxicillin 500mg,2023-11-06 12:04:44,18,RX-1930,Apotek Rawat Jalan
+DS-0294,Diazepam 5mg,2023-08-09 08:00:06,10,RX-2373,Poliklinik Anak
+DS-0295,Amoxicillin 500mg,2024-10-09 01:58:54,1,RX-1515,Poliklinik Penyakit Dalam
+DS-0296,Insulin Glargine,2023-10-19 17:45:29,28,RX-8705,Poliklinik Anak
+DS-0297,Salbutamol Inhaler,2024-09-16 20:01:27,3,RX-3982,Poliklinik Bedah
+DS-0298,Atorvastatin 20mg,2025-02-07 22:49:37,21,RX-8279,Poliklinik Anak
+DS-0299,Paracetamol 500mg,2024-01-28 14:56:26,8,RX-1510,Poliklinik Bedah
+DS-0300,Amoxicillin 500mg,2024-10-05 04:43:05,22,RX-1687,IGD
+DS-0301,Amoxicillin 500mg,2024-04-05 07:03:47,27,RX-3720,Poliklinik Kandungan
+DS-0302,Metformin 500mg,2023-09-23 01:25:15,6,RX-1433,Rawat Inap
+DS-0303,Losartan 50mg,2025-01-28 15:28:31,25,RX-9517,Poliklinik Penyakit Dalam
+DS-0304,Insulin Glargine,2023-11-19 09:38:28,15,RX-6789,ICU
+DS-0305,Ciprofloxacin 500mg,2025-03-03 04:51:44,13,RX-5601,Poliklinik Umum
+DS-0306,Ciprofloxacin 500mg,2024-06-15 00:23:34,29,RX-8660,Poliklinik Anak
+DS-0307,Metformin 500mg,2023-11-24 08:53:01,29,RX-1289,Poliklinik Penyakit Dalam
+DS-0308,Salbutamol Inhaler,2025-01-18 18:22:49,3,RX-3592,Poliklinik Kandungan
+DS-0309,Amoxicillin 500mg,2025-03-12 19:43:30,4,RX-8318,Poliklinik Bedah
+DS-0310,Metformin 500mg,2024-11-25 15:16:59,10,RX-9270,Poliklinik Bedah
+DS-0311,Metronidazole 500mg,2023-06-18 19:25:50,10,RX-2092,Poliklinik Kandungan
+DS-0312,Insulin Glargine,2024-06-05 16:51:18,9,RX-7098,Apotek Rawat Jalan
+DS-0313,Metronidazole 500mg,2024-06-22 04:02:49,2,RX-3868,Apotek Rawat Jalan
+DS-0314,Omeprazole 20mg,2023-07-31 04:22:50,9,RX-9015,Poliklinik Umum
+DS-0315,Diazepam 5mg,2025-04-13 19:33:53,16,RX-7392,Rawat Inap
+DS-0316,Furosemide 40mg,2023-06-26 06:28:21,30,RX-1541,Poliklinik Umum
+DS-0317,Metronidazole 500mg,2024-05-08 22:09:20,26,RX-5625,Poliklinik Penyakit Dalam
+DS-0318,Omeprazole 20mg,2024-12-20 14:42:01,12,RX-2299,Poliklinik Umum
+DS-0319,Metformin 500mg,2024-02-10 19:44:07,30,RX-5932,Apotek Rawat Jalan
+DS-0320,Omeprazole 20mg,2024-01-22 23:28:54,16,RX-4690,Poliklinik Umum
+DS-0321,Ciprofloxacin 500mg,2023-09-10 12:25:12,9,RX-6333,ICU
+DS-0322,Omeprazole 20mg,2025-02-01 03:26:51,24,RX-7106,Poliklinik Umum
+DS-0323,Metformin 500mg,2023-11-13 18:32:49,24,RX-1676,Rawat Inap
+DS-0324,Omeprazole 20mg,2024-05-29 04:53:12,12,RX-9574,ICU
+DS-0325,Diazepam 5mg,2024-10-22 10:29:59,30,RX-8108,ICU
+DS-0326,Omeprazole 20mg,2024-03-24 09:20:08,6,RX-7418,Poliklinik Umum
+DS-0327,Diazepam 5mg,2023-12-01 23:40:35,12,RX-9236,Rawat Inap
+DS-0328,Amoxicillin 500mg,2024-03-28 17:12:04,30,RX-7849,Rawat Inap
+DS-0329,Amoxicillin 500mg,2025-03-05 05:46:50,21,RX-8072,Poliklinik Anak
+DS-0330,Losartan 50mg,2024-03-28 15:24:47,19,RX-1640,ICU
+DS-0331,Furosemide 40mg,2023-12-12 05:16:45,1,RX-6105,IGD
+DS-0332,Ciprofloxacin 500mg,2024-11-25 03:12:49,22,RX-6582,Poliklinik Kandungan
+DS-0333,Paracetamol 500mg,2023-08-17 04:38:41,6,RX-1379,IGD
+DS-0334,Metformin 500mg,2023-06-18 02:54:04,7,RX-7011,Apotek Rawat Jalan
+DS-0335,Atorvastatin 20mg,2025-01-03 05:37:21,16,RX-7202,Poliklinik Umum
+DS-0336,Furosemide 40mg,2024-06-09 11:46:18,29,RX-6736,IGD
+DS-0337,Paracetamol 500mg,2024-05-10 00:32:05,2,RX-7367,Poliklinik Bedah
+DS-0338,Metronidazole 500mg,2024-07-18 17:23:18,11,RX-5573,Poliklinik Penyakit Dalam
+DS-0339,Amoxicillin 500mg,2023-09-13 21:30:04,22,RX-9258,Poliklinik Anak
+DS-0340,Atorvastatin 20mg,2023-11-06 11:49:57,30,RX-9866,Poliklinik Kandungan
+DS-0341,Losartan 50mg,2024-10-12 03:10:40,20,RX-5050,ICU
+DS-0342,Metronidazole 500mg,2024-07-08 19:32:25,13,RX-4390,Apotek Rawat Jalan
+DS-0343,Atorvastatin 20mg,2024-03-29 17:15:50,21,RX-8950,Poliklinik Anak
+DS-0344,Metronidazole 500mg,2024-01-09 03:29:55,17,RX-4353,Poliklinik Kandungan
+DS-0345,Diazepam 5mg,2023-08-03 13:39:10,10,RX-9141,Poliklinik Anak
+DS-0346,Salbutamol Inhaler,2023-09-03 11:42:48,1,RX-4281,Poliklinik Bedah
+DS-0347,Salbutamol Inhaler,2024-01-21 07:47:10,4,RX-9884,Poliklinik Anak
+DS-0348,Omeprazole 20mg,2025-06-05 04:07:37,23,RX-6935,Poliklinik Anak
+DS-0349,Metronidazole 500mg,2024-07-03 01:08:05,26,RX-8162,Poliklinik Bedah
+DS-0350,Furosemide 40mg,2024-05-22 04:16:16,7,RX-1042,Poliklinik Umum
+DS-0351,Metformin 500mg,2023-10-13 09:48:30,23,RX-6278,Poliklinik Kandungan
+DS-0352,Salbutamol Inhaler,2024-05-19 12:09:32,1,RX-1869,Poliklinik Kandungan
+DS-0353,Paracetamol 500mg,2024-05-03 05:18:25,4,RX-9260,Poliklinik Penyakit Dalam
+DS-0354,Diazepam 5mg,2024-09-30 05:51:25,29,RX-4579,IGD
+DS-0355,Metformin 500mg,2024-01-26 08:15:02,29,RX-9439,Poliklinik Kandungan
+DS-0356,Insulin Glargine,2025-01-20 06:57:28,26,RX-3783,Poliklinik Anak
+DS-0357,Paracetamol 500mg,2024-07-20 03:45:59,28,RX-1510,Poliklinik Penyakit Dalam
+DS-0358,Omeprazole 20mg,2024-07-20 12:40:43,8,RX-1367,Poliklinik Umum
+DS-0359,Omeprazole 20mg,2023-09-27 16:21:04,12,RX-5678,Poliklinik Penyakit Dalam
+DS-0360,Diazepam 5mg,2023-08-08 21:50:10,13,RX-7528,Poliklinik Bedah
+DS-0361,Losartan 50mg,2024-05-20 21:31:11,12,RX-2720,Rawat Inap
+DS-0362,Furosemide 40mg,2024-03-17 11:30:29,9,RX-8883,Rawat Inap
+DS-0363,Losartan 50mg,2025-03-16 23:49:04,28,RX-7143,Poliklinik Umum
+DS-0364,Amoxicillin 500mg,2024-08-06 12:51:29,1,RX-9057,Rawat Inap
+DS-0365,Ciprofloxacin 500mg,2024-08-19 12:38:51,25,RX-8627,Poliklinik Umum
+DS-0366,Insulin Glargine,2024-07-11 08:47:57,26,RX-8434,Poliklinik Bedah
+DS-0367,Ciprofloxacin 500mg,2023-11-10 12:45:21,20,RX-1337,Poliklinik Penyakit Dalam
+DS-0368,Salbutamol Inhaler,2024-06-22 08:56:58,1,RX-7584,Poliklinik Anak
+DS-0369,Ciprofloxacin 500mg,2024-02-26 13:10:36,8,RX-6439,Poliklinik Umum
+DS-0370,Losartan 50mg,2024-02-28 10:45:47,23,RX-4651,Poliklinik Bedah
+DS-0371,Diazepam 5mg,2025-03-15 14:15:53,18,RX-8342,Poliklinik Bedah
+DS-0372,Ciprofloxacin 500mg,2025-02-16 20:11:08,24,RX-8548,Poliklinik Penyakit Dalam
+DS-0373,Insulin Glargine,2023-12-11 23:50:29,8,RX-8133,Poliklinik Bedah
+DS-0374,Losartan 50mg,2023-09-29 17:45:18,26,RX-3858,Poliklinik Penyakit Dalam
+DS-0375,Ciprofloxacin 500mg,2024-12-30 15:06:17,5,RX-9542,Poliklinik Penyakit Dalam
+DS-0376,Amoxicillin 500mg,2024-07-25 10:53:24,22,RX-5765,Poliklinik Umum
+DS-0377,Metformin 500mg,2024-02-23 10:43:45,23,RX-9785,ICU
+DS-0378,Omeprazole 20mg,2024-11-10 20:57:31,30,RX-5074,Poliklinik Umum
+DS-0379,Diazepam 5mg,2024-12-28 00:24:23,29,RX-5386,ICU
+DS-0380,Amoxicillin 500mg,2023-10-26 14:08:26,28,RX-5975,Poliklinik Anak
+DS-0381,Furosemide 40mg,2023-08-14 07:35:01,16,RX-4325,Poliklinik Anak
+DS-0382,Atorvastatin 20mg,2024-03-20 21:48:53,25,RX-6588,Apotek Rawat Jalan
+DS-0383,Amoxicillin 500mg,2024-08-19 07:43:24,20,RX-1186,Poliklinik Bedah
+DS-0384,Diazepam 5mg,2024-11-16 03:30:38,14,RX-1731,Poliklinik Bedah
+DS-0385,Insulin Glargine,2024-04-16 03:45:15,4,RX-9914,Poliklinik Bedah
+DS-0386,Ciprofloxacin 500mg,2024-07-03 10:59:48,20,RX-8179,Poliklinik Anak
+DS-0387,Paracetamol 500mg,2025-05-08 12:55:07,1,RX-6409,IGD
+DS-0388,Salbutamol Inhaler,2023-06-22 05:10:10,1,RX-7048,Rawat Inap
+DS-0389,Metronidazole 500mg,2023-08-29 13:28:08,27,RX-9825,Poliklinik Penyakit Dalam
+DS-0390,Ciprofloxacin 500mg,2025-05-30 22:33:10,19,RX-5703,IGD
+DS-0391,Metronidazole 500mg,2023-08-22 21:19:55,12,RX-2092,Poliklinik Kandungan
+DS-0392,Insulin Glargine,2023-08-13 03:38:44,22,RX-2791,ICU
+DS-0393,Atorvastatin 20mg,2024-03-05 06:15:02,29,RX-9178,IGD
+DS-0394,Amoxicillin 500mg,2024-02-05 09:33:36,19,RX-2197,Rawat Inap
+DS-0395,Furosemide 40mg,2024-11-29 07:41:45,1,RX-9857,Apotek Rawat Jalan
+DS-0396,Ciprofloxacin 500mg,2024-12-08 02:01:02,11,RX-9716,Poliklinik Umum
+DS-0397,Omeprazole 20mg,2025-04-21 14:19:34,26,RX-1956,Poliklinik Bedah
+DS-0398,Paracetamol 500mg,2024-07-27 21:55:05,9,RX-3072,Poliklinik Umum
+DS-0399,Diazepam 5mg,2024-03-31 19:00:47,12,RX-9209,Poliklinik Penyakit Dalam
+DS-0400,Ciprofloxacin 500mg,2025-04-08 02:28:50,22,RX-2024,Poliklinik Kandungan
+DS-0401,Insulin Glargine,2023-08-10 05:54:17,5,RX-8047,Rawat Inap
+DS-0402,Omeprazole 20mg,2025-04-28 19:48:37,25,RX-7925,IGD
+DS-0403,Insulin Glargine,2024-06-10 08:02:26,5,RX-2031,Poliklinik Umum
+DS-0404,Losartan 50mg,2025-02-12 08:26:24,27,RX-1492,Poliklinik Umum
+DS-0405,Salbutamol Inhaler,2024-05-21 20:43:26,4,RX-5626,Rawat Inap
+DS-0406,Paracetamol 500mg,2025-02-03 22:10:03,12,RX-8457,Poliklinik Umum
+DS-0407,Paracetamol 500mg,2025-01-19 12:43:50,11,RX-5524,Poliklinik Kandungan
+DS-0408,Metronidazole 500mg,2025-02-02 20:48:45,15,RX-4676,Apotek Rawat Jalan
+DS-0409,Insulin Glargine,2025-03-06 04:19:48,8,RX-1452,Poliklinik Penyakit Dalam
+DS-0410,Diazepam 5mg,2024-12-19 14:48:43,25,RX-8834,ICU
+DS-0411,Salbutamol Inhaler,2024-07-13 10:38:38,1,RX-1014,Poliklinik Penyakit Dalam
+DS-0412,Furosemide 40mg,2025-03-09 05:35:14,1,RX-9193,Poliklinik Umum
+DS-0413,Paracetamol 500mg,2023-10-08 14:11:58,25,RX-8573,Apotek Rawat Jalan
+DS-0414,Metronidazole 500mg,2025-05-11 05:20:26,19,RX-1248,Apotek Rawat Jalan
+DS-0415,Omeprazole 20mg,2023-09-01 13:44:41,28,RX-3957,Poliklinik Umum
+DS-0416,Insulin Glargine,2024-03-18 14:55:28,5,RX-3742,ICU
+DS-0417,Paracetamol 500mg,2025-05-20 19:48:55,12,RX-6982,ICU
+DS-0418,Salbutamol Inhaler,2025-01-22 06:09:49,4,RX-8268,Poliklinik Bedah
+DS-0419,Ciprofloxacin 500mg,2024-10-30 13:28:21,23,RX-7437,Poliklinik Anak
+DS-0420,Ciprofloxacin 500mg,2024-06-25 20:19:08,18,RX-9021,Poliklinik Penyakit Dalam
+DS-0421,Atorvastatin 20mg,2023-10-15 19:29:12,1,RX-2286,Poliklinik Kandungan
+DS-0422,Metronidazole 500mg,2024-02-29 00:33:12,8,RX-8167,Poliklinik Penyakit Dalam
+DS-0423,Losartan 50mg,2024-04-01 11:07:15,16,RX-8606,ICU
+DS-0424,Salbutamol Inhaler,2024-05-16 10:07:19,2,RX-2023,Poliklinik Umum
+DS-0425,Losartan 50mg,2024-06-05 13:38:27,16,RX-3969,Poliklinik Bedah
+DS-0426,Diazepam 5mg,2024-09-29 05:16:58,24,RX-2396,Poliklinik Penyakit Dalam
+DS-0427,Ciprofloxacin 500mg,2024-07-05 09:47:16,25,RX-7736,ICU
+DS-0428,Ciprofloxacin 500mg,2025-03-07 12:38:03,24,RX-8897,Poliklinik Bedah
+DS-0429,Amoxicillin 500mg,2024-06-14 13:52:01,22,RX-5269,Poliklinik Umum
+DS-0430,Metformin 500mg,2024-12-31 05:15:30,2,RX-7205,Poliklinik Penyakit Dalam
+DS-0431,Losartan 50mg,2025-05-10 21:08:06,16,RX-7047,Rawat Inap
+DS-0432,Metformin 500mg,2024-12-24 23:22:12,25,RX-4291,Poliklinik Kandungan
+DS-0433,Losartan 50mg,2023-11-21 18:55:53,23,RX-5507,ICU
+DS-0434,Losartan 50mg,2024-03-11 17:55:42,15,RX-5585,Poliklinik Kandungan
+DS-0435,Insulin Glargine,2024-01-21 20:55:36,5,RX-6752,Rawat Inap
+DS-0436,Furosemide 40mg,2025-05-04 10:28:39,27,RX-3986,Poliklinik Bedah
+DS-0437,Paracetamol 500mg,2024-10-14 19:19:47,4,RX-7491,IGD
+DS-0438,Amoxicillin 500mg,2024-12-05 08:23:56,29,RX-9535,Apotek Rawat Jalan
+DS-0439,Metformin 500mg,2023-11-03 10:01:38,4,RX-8832,Rawat Inap
+DS-0440,Omeprazole 20mg,2024-08-11 13:08:54,4,RX-9394,IGD
+DS-0441,Diazepam 5mg,2025-02-17 15:52:55,30,RX-9895,Rawat Inap
+DS-0442,Salbutamol Inhaler,2024-09-24 12:02:15,2,RX-4954,Poliklinik Bedah
+DS-0443,Ciprofloxacin 500mg,2025-01-22 02:19:18,6,RX-6188,Apotek Rawat Jalan
+DS-0444,Insulin Glargine,2024-11-21 10:08:50,25,RX-6706,Poliklinik Kandungan
+DS-0445,Salbutamol Inhaler,2025-05-18 05:02:56,2,RX-5952,Poliklinik Anak
+DS-0446,Atorvastatin 20mg,2023-07-11 07:29:50,16,RX-5438,ICU
+DS-0447,Losartan 50mg,2023-10-01 00:30:36,22,RX-6220,Apotek Rawat Jalan
+DS-0448,Metformin 500mg,2024-07-04 11:56:42,18,RX-4481,ICU
+DS-0449,Losartan 50mg,2023-06-21 21:30:32,29,RX-2437,ICU
+DS-0450,Metformin 500mg,2025-04-29 07:58:06,1,RX-4080,Poliklinik Penyakit Dalam
+DS-0451,Furosemide 40mg,2024-12-12 17:16:41,25,RX-8653,Apotek Rawat Jalan
+DS-0452,Metformin 500mg,2024-12-23 19:12:23,9,RX-8962,ICU
+DS-0453,Insulin Glargine,2023-08-13 19:16:35,27,RX-9940,Poliklinik Kandungan
+DS-0454,Losartan 50mg,2024-10-21 23:48:32,5,RX-8797,Poliklinik Penyakit Dalam
+DS-0455,Diazepam 5mg,2023-11-01 03:27:58,15,RX-2591,Poliklinik Anak
+DS-0456,Omeprazole 20mg,2024-11-17 11:27:55,17,RX-7050,Poliklinik Kandungan
+DS-0457,Amoxicillin 500mg,2024-07-27 07:46:55,10,RX-9706,ICU
+DS-0458,Insulin Glargine,2025-03-30 13:18:30,29,RX-4647,IGD
+DS-0459,Metformin 500mg,2024-04-16 06:56:13,18,RX-3065,Poliklinik Bedah
+DS-0460,Atorvastatin 20mg,2024-01-21 04:30:02,13,RX-1150,IGD
+DS-0461,Losartan 50mg,2024-11-20 20:27:50,9,RX-7646,Poliklinik Kandungan
+DS-0462,Salbutamol Inhaler,2024-08-07 21:52:07,1,RX-3949,Poliklinik Anak
+DS-0463,Ciprofloxacin 500mg,2023-08-26 21:33:26,5,RX-7299,Poliklinik Penyakit Dalam
+DS-0464,Atorvastatin 20mg,2023-10-17 11:22:01,12,RX-7102,Poliklinik Bedah
+DS-0465,Salbutamol Inhaler,2023-09-19 01:44:51,4,RX-8105,Rawat Inap
+DS-0466,Ciprofloxacin 500mg,2024-08-25 02:20:40,9,RX-1566,Apotek Rawat Jalan
+DS-0467,Metronidazole 500mg,2023-11-10 15:57:11,11,RX-3251,IGD
+DS-0468,Ciprofloxacin 500mg,2024-12-27 16:28:00,6,RX-2623,ICU
+DS-0469,Metformin 500mg,2024-12-25 22:21:29,16,RX-7414,Poliklinik Penyakit Dalam
+DS-0470,Furosemide 40mg,2024-08-13 05:57:49,9,RX-4543,Poliklinik Umum
+DS-0471,Metronidazole 500mg,2024-06-27 10:36:02,9,RX-2959,Poliklinik Kandungan
+DS-0472,Furosemide 40mg,2025-04-08 07:56:55,16,RX-7185,Poliklinik Anak
+DS-0473,Furosemide 40mg,2025-05-22 05:19:49,5,RX-6424,ICU
+DS-0474,Omeprazole 20mg,2024-09-14 06:21:35,13,RX-8434,IGD
+DS-0475,Ciprofloxacin 500mg,2023-10-20 19:04:17,7,RX-3315,Rawat Inap
+DS-0476,Insulin Glargine,2023-07-03 12:02:43,6,RX-5416,Apotek Rawat Jalan
+DS-0477,Atorvastatin 20mg,2025-03-25 05:40:55,2,RX-8167,IGD
+DS-0478,Omeprazole 20mg,2024-03-15 21:34:57,12,RX-3705,IGD
+DS-0479,Atorvastatin 20mg,2024-06-02 17:30:32,1,RX-7852,Poliklinik Anak
+DS-0480,Furosemide 40mg,2025-03-21 21:35:30,9,RX-9874,IGD
+DS-0481,Amoxicillin 500mg,2024-08-16 07:37:50,12,RX-9174,Poliklinik Anak
+DS-0482,Furosemide 40mg,2025-02-22 07:39:16,25,RX-9279,Rawat Inap
+DS-0483,Atorvastatin 20mg,2023-08-22 12:38:22,23,RX-3106,Poliklinik Kandungan
+DS-0484,Paracetamol 500mg,2024-04-27 18:14:20,2,RX-8536,ICU
+DS-0485,Furosemide 40mg,2025-05-27 23:09:24,3,RX-3264,Poliklinik Bedah
+DS-0486,Amoxicillin 500mg,2024-04-10 07:22:01,7,RX-4169,Poliklinik Penyakit Dalam
+DS-0487,Losartan 50mg,2024-10-03 00:23:43,25,RX-4661,Apotek Rawat Jalan
+DS-0488,Paracetamol 500mg,2025-03-06 15:22:22,25,RX-5937,ICU
+DS-0489,Salbutamol Inhaler,2024-03-20 06:36:34,1,RX-7085,Poliklinik Bedah
+DS-0490,Insulin Glargine,2025-01-25 07:30:36,27,RX-2199,Poliklinik Bedah
+DS-0491,Paracetamol 500mg,2024-09-14 00:48:51,12,RX-2031,Poliklinik Umum
+DS-0492,Atorvastatin 20mg,2024-01-24 18:22:59,29,RX-1953,Poliklinik Anak
+DS-0493,Losartan 50mg,2024-07-08 10:42:27,27,RX-8480,Poliklinik Bedah
+DS-0494,Losartan 50mg,2025-02-05 15:21:51,12,RX-4603,Poliklinik Anak
+DS-0495,Diazepam 5mg,2023-07-19 23:00:57,28,RX-5714,Poliklinik Anak
+DS-0496,Insulin Glargine,2024-08-12 05:32:57,13,RX-6125,IGD
+DS-0497,Atorvastatin 20mg,2023-08-27 15:01:21,20,RX-5792,Rawat Inap
+DS-0498,Omeprazole 20mg,2024-07-09 19:49:57,19,RX-6533,ICU
+DS-0499,Diazepam 5mg,2025-05-26 00:35:37,30,RX-3588,Rawat Inap
+DS-0500,Ciprofloxacin 500mg,2023-06-13 08:03:09,25,RX-1293,Apotek Rawat Jalan
+DS-0501,Diazepam 5mg,2024-10-26 23:36:02,14,RX-2318,Poliklinik Kandungan
+DS-0502,Ciprofloxacin 500mg,2023-07-04 13:19:12,25,RX-9184,Apotek Rawat Jalan
+DS-0503,Insulin Glargine,2025-01-20 07:57:10,22,RX-9186,ICU
+DS-0504,Salbutamol Inhaler,2023-06-18 00:51:39,4,RX-9996,Rawat Inap
+DS-0505,Salbutamol Inhaler,2025-03-17 23:09:07,5,RX-1558,Rawat Inap
+DS-0506,Furosemide 40mg,2023-08-11 15:31:06,12,RX-9639,Poliklinik Penyakit Dalam
+DS-0507,Insulin Glargine,2024-07-16 07:02:18,21,RX-7740,Poliklinik Anak
+DS-0508,Metronidazole 500mg,2023-12-16 20:21:56,9,RX-2865,Poliklinik Umum
+DS-0509,Furosemide 40mg,2024-09-08 18:28:29,5,RX-2110,IGD
+DS-0510,Paracetamol 500mg,2024-02-29 10:44:19,30,RX-9359,Poliklinik Umum
+DS-0511,Omeprazole 20mg,2024-06-29 19:13:11,30,RX-9225,Poliklinik Kandungan
+DS-0512,Diazepam 5mg,2024-01-07 22:55:05,14,RX-4394,Poliklinik Kandungan
+DS-0513,Salbutamol Inhaler,2024-01-24 22:19:47,5,RX-5936,IGD
+DS-0514,Metformin 500mg,2024-06-24 21:44:04,11,RX-9984,Rawat Inap
+DS-0515,Omeprazole 20mg,2023-10-22 22:09:23,6,RX-6750,Poliklinik Bedah
+DS-0516,Omeprazole 20mg,2023-07-21 16:38:03,17,RX-3507,Poliklinik Anak
+DS-0517,Omeprazole 20mg,2025-05-18 11:10:42,30,RX-5611,Poliklinik Bedah
+DS-0518,Ciprofloxacin 500mg,2024-09-02 21:19:35,3,RX-4088,Rawat Inap
+DS-0519,Diazepam 5mg,2024-01-15 10:26:51,18,RX-4690,Poliklinik Umum
+DS-0520,Losartan 50mg,2025-02-22 11:50:07,15,RX-9272,IGD
+DS-0521,Omeprazole 20mg,2024-03-04 05:12:54,20,RX-6789,IGD
+DS-0522,Insulin Glargine,2023-07-28 06:54:28,26,RX-4864,Poliklinik Bedah
+DS-0523,Atorvastatin 20mg,2023-12-13 13:01:33,30,RX-7696,Poliklinik Kandungan
+DS-0524,Insulin Glargine,2024-05-14 10:23:20,17,RX-1867,ICU
+DS-0525,Amoxicillin 500mg,2024-10-09 18:33:10,12,RX-5682,Poliklinik Kandungan
+DS-0526,Omeprazole 20mg,2023-11-14 16:46:23,28,RX-4407,Poliklinik Kandungan
+DS-0527,Furosemide 40mg,2024-11-06 06:49:41,12,RX-7505,Poliklinik Anak
+DS-0528,Paracetamol 500mg,2023-07-19 08:11:57,10,RX-9086,Poliklinik Umum
+DS-0529,Atorvastatin 20mg,2024-12-08 15:49:31,9,RX-8453,Rawat Inap
+DS-0530,Metformin 500mg,2024-12-07 10:59:22,25,RX-4893,Poliklinik Kandungan
+DS-0531,Furosemide 40mg,2023-09-19 10:19:08,9,RX-6628,ICU
+DS-0532,Metronidazole 500mg,2024-03-25 07:29:00,25,RX-1915,Apotek Rawat Jalan
+DS-0533,Diazepam 5mg,2024-01-14 18:17:30,4,RX-7294,Poliklinik Kandungan
+DS-0534,Diazepam 5mg,2024-07-16 04:27:19,17,RX-3078,Poliklinik Kandungan
+DS-0535,Salbutamol Inhaler,2024-07-19 19:45:23,2,RX-6773,Rawat Inap
+DS-0536,Paracetamol 500mg,2023-06-12 18:47:30,30,RX-1666,Poliklinik Umum
+DS-0537,Atorvastatin 20mg,2024-01-12 06:51:02,29,RX-2668,Poliklinik Bedah
+DS-0538,Atorvastatin 20mg,2024-05-02 22:28:29,20,RX-3075,Poliklinik Kandungan
+DS-0539,Diazepam 5mg,2023-12-15 18:30:41,18,RX-6178,Poliklinik Bedah
+DS-0540,Paracetamol 500mg,2024-02-18 19:16:31,7,RX-8141,Rawat Inap
+DS-0541,Furosemide 40mg,2024-11-07 02:22:24,11,RX-1368,Poliklinik Penyakit Dalam
+DS-0542,Ciprofloxacin 500mg,2023-06-27 15:11:07,17,RX-9271,Poliklinik Penyakit Dalam
+DS-0543,Ciprofloxacin 500mg,2023-08-03 11:53:56,20,RX-7585,ICU
+DS-0544,Metformin 500mg,2024-03-24 20:14:08,3,RX-5592,ICU
+DS-0545,Atorvastatin 20mg,2025-03-01 10:53:43,15,RX-7899,IGD
+DS-0546,Atorvastatin 20mg,2024-03-04 21:33:50,24,RX-7968,Poliklinik Anak
+DS-0547,Diazepam 5mg,2023-06-25 09:35:21,23,RX-7859,Poliklinik Bedah
+DS-0548,Paracetamol 500mg,2023-10-18 03:55:18,18,RX-5467,Poliklinik Kandungan
+DS-0549,Salbutamol Inhaler,2023-12-22 10:14:29,3,RX-4241,Poliklinik Penyakit Dalam
+DS-0550,Furosemide 40mg,2024-11-10 07:13:34,6,RX-3387,Poliklinik Anak
+DS-0551,Paracetamol 500mg,2023-09-18 02:03:08,9,RX-4646,Poliklinik Penyakit Dalam
+DS-0552,Atorvastatin 20mg,2023-10-24 09:02:51,13,RX-4075,ICU
+DS-0553,Ciprofloxacin 500mg,2024-10-12 21:00:08,27,RX-8163,ICU
+DS-0554,Furosemide 40mg,2024-11-03 03:37:07,3,RX-2408,Poliklinik Anak
+DS-0555,Metformin 500mg,2025-03-01 08:18:14,6,RX-4986,IGD
+DS-0556,Amoxicillin 500mg,2023-06-30 22:34:30,18,RX-6259,Poliklinik Anak
+DS-0557,Losartan 50mg,2023-10-15 09:46:22,10,RX-5670,IGD
+DS-0558,Paracetamol 500mg,2024-12-30 14:44:40,29,RX-7772,Poliklinik Penyakit Dalam
+DS-0559,Atorvastatin 20mg,2024-07-02 18:50:51,30,RX-4072,Poliklinik Kandungan
+DS-0560,Losartan 50mg,2025-04-12 21:40:29,17,RX-5761,Poliklinik Umum
+DS-0561,Omeprazole 20mg,2024-12-29 16:00:59,26,RX-9150,Poliklinik Umum
+DS-0562,Diazepam 5mg,2023-08-01 09:57:16,27,RX-5989,Poliklinik Anak
+DS-0563,Atorvastatin 20mg,2023-08-22 03:26:42,10,RX-1289,Poliklinik Umum
+DS-0564,Diazepam 5mg,2023-09-04 22:47:00,14,RX-1702,Poliklinik Bedah
+DS-0565,Atorvastatin 20mg,2024-09-11 07:21:29,21,RX-2438,ICU
+DS-0566,Furosemide 40mg,2025-01-11 07:16:29,17,RX-2041,Apotek Rawat Jalan
+DS-0567,Omeprazole 20mg,2023-08-14 10:20:31,16,RX-5538,Poliklinik Anak
+DS-0568,Paracetamol 500mg,2023-07-06 19:45:36,5,RX-9588,Poliklinik Umum
+DS-0569,Amoxicillin 500mg,2024-12-30 06:28:58,15,RX-7927,ICU
+DS-0570,Metformin 500mg,2023-11-25 15:29:19,22,RX-5859,IGD
+DS-0571,Metformin 500mg,2024-08-08 19:39:59,11,RX-8998,Poliklinik Kandungan
+DS-0572,Losartan 50mg,2024-03-28 19:40:00,23,RX-4293,IGD
+DS-0573,Insulin Glargine,2024-03-13 21:12:08,23,RX-7869,Poliklinik Penyakit Dalam
+DS-0574,Atorvastatin 20mg,2025-03-27 21:42:26,29,RX-6437,Apotek Rawat Jalan
+DS-0575,Losartan 50mg,2024-08-15 05:36:56,4,RX-2114,Rawat Inap
+DS-0576,Paracetamol 500mg,2024-12-28 21:03:39,29,RX-8352,Rawat Inap
+DS-0577,Atorvastatin 20mg,2025-05-13 04:50:10,9,RX-5366,IGD
+DS-0578,Losartan 50mg,2023-08-11 06:38:26,7,RX-5811,Poliklinik Anak
+DS-0579,Amoxicillin 500mg,2024-04-21 09:36:41,28,RX-3713,Poliklinik Umum
+DS-0580,Ciprofloxacin 500mg,2023-12-28 10:45:49,29,RX-3876,ICU
+DS-0581,Amoxicillin 500mg,2024-02-03 13:44:47,14,RX-9658,Rawat Inap
+DS-0582,Atorvastatin 20mg,2024-09-07 18:20:14,17,RX-8807,ICU
+DS-0583,Ciprofloxacin 500mg,2023-08-20 12:14:00,1,RX-5528,Rawat Inap
+DS-0584,Diazepam 5mg,2024-06-13 09:41:28,12,RX-6809,Poliklinik Bedah
+DS-0585,Furosemide 40mg,2024-04-21 01:00:16,15,RX-3600,Poliklinik Bedah
+DS-0586,Metformin 500mg,2024-02-26 03:03:00,7,RX-5040,Poliklinik Anak
+DS-0587,Ciprofloxacin 500mg,2023-12-02 07:36:52,17,RX-7974,Poliklinik Penyakit Dalam
+DS-0588,Metformin 500mg,2024-06-30 18:18:52,5,RX-8916,Poliklinik Kandungan
+DS-0589,Omeprazole 20mg,2025-05-17 11:58:03,19,RX-5197,Poliklinik Bedah
+DS-0590,Salbutamol Inhaler,2025-04-15 16:52:17,5,RX-8086,Poliklinik Penyakit Dalam
+DS-0591,Insulin Glargine,2025-05-28 04:56:31,23,RX-2779,Poliklinik Penyakit Dalam
+DS-0592,Metronidazole 500mg,2024-09-21 20:25:31,10,RX-8160,Rawat Inap
+DS-0593,Metformin 500mg,2024-11-20 00:47:48,8,RX-8519,Poliklinik Kandungan
+DS-0594,Omeprazole 20mg,2024-07-03 00:36:31,28,RX-2918,Apotek Rawat Jalan
+DS-0595,Atorvastatin 20mg,2023-10-17 21:27:08,11,RX-2775,Poliklinik Bedah
+DS-0596,Salbutamol Inhaler,2024-04-11 08:31:39,3,RX-9823,Apotek Rawat Jalan
+DS-0597,Omeprazole 20mg,2025-02-14 00:42:24,11,RX-6293,Apotek Rawat Jalan
+DS-0598,Atorvastatin 20mg,2024-01-12 11:24:49,26,RX-8438,Poliklinik Kandungan
+DS-0599,Paracetamol 500mg,2024-11-11 19:09:30,12,RX-7506,Poliklinik Anak
+DS-0600,Metformin 500mg,2024-01-25 03:01:41,27,RX-3562,Poliklinik Anak
+DS-0601,Atorvastatin 20mg,2023-07-15 23:08:38,8,RX-8763,Poliklinik Penyakit Dalam
+DS-0602,Paracetamol 500mg,2023-12-25 08:33:29,29,RX-3920,Poliklinik Penyakit Dalam
+DS-0603,Metformin 500mg,2024-02-23 10:28:42,28,RX-5724,Poliklinik Kandungan
+DS-0604,Atorvastatin 20mg,2023-12-18 03:04:25,9,RX-9075,Poliklinik Anak
+DS-0605,Metronidazole 500mg,2024-11-23 15:08:30,28,RX-4671,Poliklinik Bedah
+DS-0606,Metronidazole 500mg,2024-07-09 09:08:46,23,RX-5837,Rawat Inap
+DS-0607,Salbutamol Inhaler,2023-07-27 20:36:08,2,RX-2473,Apotek Rawat Jalan
+DS-0608,Omeprazole 20mg,2025-04-20 23:06:22,19,RX-9710,Poliklinik Penyakit Dalam
+DS-0609,Atorvastatin 20mg,2023-08-13 15:38:19,5,RX-6310,Poliklinik Kandungan
+DS-0610,Ciprofloxacin 500mg,2023-07-27 01:24:48,21,RX-3556,Apotek Rawat Jalan
+DS-0611,Ciprofloxacin 500mg,2024-08-22 00:45:38,8,RX-5787,ICU
+DS-0612,Insulin Glargine,2024-03-15 01:30:27,21,RX-2936,Poliklinik Anak
+DS-0613,Paracetamol 500mg,2023-12-31 09:33:07,8,RX-7817,Poliklinik Umum
+DS-0614,Salbutamol Inhaler,2025-05-19 23:24:30,2,RX-8892,Poliklinik Penyakit Dalam
+DS-0615,Diazepam 5mg,2024-08-02 07:56:05,4,RX-5348,ICU
+DS-0616,Diazepam 5mg,2025-02-23 23:22:06,15,RX-5680,Poliklinik Bedah
+DS-0617,Ciprofloxacin 500mg,2025-05-02 20:52:49,26,RX-1394,ICU
+DS-0618,Metronidazole 500mg,2023-12-13 06:14:30,17,RX-5113,Rawat Inap
+DS-0619,Diazepam 5mg,2024-01-09 16:41:42,4,RX-8659,ICU
+DS-0620,Amoxicillin 500mg,2024-11-15 08:35:52,28,RX-1591,Rawat Inap
+DS-0621,Furosemide 40mg,2023-10-29 17:08:13,17,RX-5887,Poliklinik Bedah
+DS-0622,Losartan 50mg,2024-05-11 22:56:38,7,RX-4171,Poliklinik Umum
+DS-0623,Diazepam 5mg,2024-07-24 06:19:07,24,RX-4392,ICU
+DS-0624,Paracetamol 500mg,2024-10-23 19:36:10,29,RX-1355,ICU
+DS-0625,Omeprazole 20mg,2024-09-02 13:49:43,3,RX-3611,Poliklinik Anak
+DS-0626,Amoxicillin 500mg,2024-06-18 12:14:21,24,RX-4745,Apotek Rawat Jalan
+DS-0627,Salbutamol Inhaler,2025-01-01 16:28:29,2,RX-7304,Poliklinik Bedah
+DS-0628,Amoxicillin 500mg,2025-05-16 21:27:20,23,RX-4437,Rawat Inap
+DS-0629,Ciprofloxacin 500mg,2025-03-31 17:46:31,16,RX-5952,Apotek Rawat Jalan
+DS-0630,Diazepam 5mg,2024-12-26 19:08:09,12,RX-3877,Poliklinik Penyakit Dalam
+DS-0631,Metronidazole 500mg,2024-04-22 09:18:55,26,RX-3990,Rawat Inap
+DS-0632,Paracetamol 500mg,2024-10-01 00:58:04,16,RX-4909,Poliklinik Bedah
+DS-0633,Paracetamol 500mg,2024-07-07 18:02:34,8,RX-1385,IGD
+DS-0634,Omeprazole 20mg,2025-03-28 19:58:32,18,RX-1110,Poliklinik Bedah
+DS-0635,Losartan 50mg,2024-09-06 13:50:24,16,RX-6126,Poliklinik Penyakit Dalam
+DS-0636,Furosemide 40mg,2024-01-20 20:45:07,9,RX-4385,Apotek Rawat Jalan
+DS-0637,Diazepam 5mg,2024-09-11 00:10:43,25,RX-9270,Poliklinik Kandungan
+DS-0638,Insulin Glargine,2023-09-06 21:15:57,15,RX-5667,Poliklinik Anak
+DS-0639,Diazepam 5mg,2024-03-29 05:22:31,20,RX-6839,Poliklinik Penyakit Dalam
+DS-0640,Metformin 500mg,2023-07-22 10:59:47,10,RX-4257,Poliklinik Penyakit Dalam
+DS-0641,Paracetamol 500mg,2024-11-11 13:46:54,6,RX-7115,Poliklinik Anak
+DS-0642,Metformin 500mg,2024-12-12 09:18:26,22,RX-2467,Rawat Inap
+DS-0643,Metronidazole 500mg,2024-10-18 05:31:23,19,RX-3477,Poliklinik Umum
+DS-0644,Atorvastatin 20mg,2024-01-12 07:59:13,22,RX-4182,Poliklinik Anak
+DS-0645,Furosemide 40mg,2025-01-27 04:25:52,25,RX-3371,IGD
+DS-0646,Diazepam 5mg,2024-11-30 14:02:34,22,RX-9849,ICU
+DS-0647,Insulin Glargine,2024-01-12 09:24:08,19,RX-4641,Rawat Inap
+DS-0648,Atorvastatin 20mg,2024-10-16 02:40:51,6,RX-3548,Apotek Rawat Jalan
+DS-0649,Furosemide 40mg,2025-05-31 02:16:39,14,RX-2785,ICU
+DS-0650,Losartan 50mg,2024-05-23 12:50:55,22,RX-4841,Poliklinik Penyakit Dalam
+DS-0651,Atorvastatin 20mg,2024-01-30 05:08:50,19,RX-8761,Poliklinik Anak
+DS-0652,Paracetamol 500mg,2024-11-23 10:39:23,4,RX-1973,Poliklinik Bedah
+DS-0653,Paracetamol 500mg,2024-07-02 22:32:54,13,RX-4363,IGD
+DS-0654,Ciprofloxacin 500mg,2024-04-08 18:34:27,13,RX-2908,Poliklinik Umum
+DS-0655,Amoxicillin 500mg,2024-08-25 03:13:01,14,RX-2918,Poliklinik Penyakit Dalam
+DS-0656,Ciprofloxacin 500mg,2023-11-11 20:56:10,10,RX-2376,Poliklinik Anak
+DS-0657,Furosemide 40mg,2023-06-22 22:49:38,8,RX-1736,Apotek Rawat Jalan
+DS-0658,Amoxicillin 500mg,2025-02-02 15:40:57,16,RX-7393,Poliklinik Penyakit Dalam
+DS-0659,Paracetamol 500mg,2024-07-09 18:41:20,28,RX-8061,Poliklinik Penyakit Dalam
+DS-0660,Salbutamol Inhaler,2024-01-21 02:24:21,1,RX-4550,Poliklinik Kandungan
+DS-0661,Metronidazole 500mg,2024-01-04 02:59:27,29,RX-7826,Poliklinik Kandungan
+DS-0662,Losartan 50mg,2025-03-02 16:31:10,17,RX-6612,Apotek Rawat Jalan
+DS-0663,Omeprazole 20mg,2024-09-04 03:22:23,7,RX-9356,Apotek Rawat Jalan
+DS-0664,Furosemide 40mg,2023-07-06 07:41:53,22,RX-3268,Apotek Rawat Jalan
+DS-0665,Furosemide 40mg,2023-08-18 02:03:50,12,RX-4247,IGD
+DS-0666,Diazepam 5mg,2025-01-20 10:46:28,14,RX-6888,Poliklinik Kandungan
+DS-0667,Metronidazole 500mg,2024-03-21 04:52:24,23,RX-6273,Apotek Rawat Jalan
+DS-0668,Salbutamol Inhaler,2024-11-15 21:32:38,2,RX-5258,Poliklinik Penyakit Dalam
+DS-0669,Salbutamol Inhaler,2024-04-23 12:28:02,3,RX-4397,Poliklinik Bedah
+DS-0670,Diazepam 5mg,2023-07-14 06:01:38,30,RX-2363,IGD
+DS-0671,Paracetamol 500mg,2024-10-12 22:58:34,12,RX-4396,Poliklinik Anak
+DS-0672,Amoxicillin 500mg,2024-08-27 16:47:35,13,RX-2105,Poliklinik Anak
+DS-0673,Metformin 500mg,2025-01-31 23:18:40,11,RX-5262,IGD
+DS-0674,Metronidazole 500mg,2024-10-05 04:25:21,1,RX-9841,ICU
+DS-0675,Ciprofloxacin 500mg,2024-04-16 22:21:01,11,RX-6900,Poliklinik Umum
+DS-0676,Amoxicillin 500mg,2023-11-27 16:49:56,21,RX-7199,Poliklinik Umum
+DS-0677,Metronidazole 500mg,2025-03-22 10:25:20,23,RX-3456,Poliklinik Kandungan
+DS-0678,Losartan 50mg,2024-03-14 01:50:38,21,RX-8642,Poliklinik Anak
+DS-0679,Paracetamol 500mg,2023-11-22 09:40:15,3,RX-3999,ICU
+DS-0680,Salbutamol Inhaler,2023-12-02 12:47:17,4,RX-6020,ICU
+DS-0681,Amoxicillin 500mg,2024-03-04 18:43:48,2,RX-7538,Poliklinik Bedah
+DS-0682,Metronidazole 500mg,2025-02-21 18:53:44,12,RX-7001,Rawat Inap
+DS-0683,Metronidazole 500mg,2025-01-18 04:47:17,27,RX-6115,IGD
+DS-0684,Diazepam 5mg,2024-10-18 14:34:31,7,RX-7545,Apotek Rawat Jalan
+DS-0685,Ciprofloxacin 500mg,2023-11-02 19:11:08,22,RX-6531,IGD
+DS-0686,Paracetamol 500mg,2024-03-21 08:44:35,8,RX-8895,Rawat Inap
+DS-0687,Furosemide 40mg,2024-04-14 02:11:02,6,RX-4480,Apotek Rawat Jalan
+DS-0688,Salbutamol Inhaler,2024-05-08 22:06:11,5,RX-2837,Poliklinik Anak
+DS-0689,Paracetamol 500mg,2024-01-26 05:47:48,17,RX-9519,Poliklinik Umum
+DS-0690,Diazepam 5mg,2024-02-03 03:56:43,11,RX-8020,ICU
+DS-0691,Losartan 50mg,2025-01-03 16:01:44,16,RX-4338,Poliklinik Anak
+DS-0692,Omeprazole 20mg,2023-10-27 14:34:41,2,RX-6651,Rawat Inap
+DS-0693,Metformin 500mg,2024-06-06 19:01:15,28,RX-1433,Poliklinik Kandungan
+DS-0694,Losartan 50mg,2024-10-16 17:30:17,22,RX-7102,Poliklinik Anak
+DS-0695,Paracetamol 500mg,2023-10-16 04:03:22,15,RX-4900,Poliklinik Bedah
+DS-0696,Losartan 50mg,2024-10-05 04:30:59,13,RX-4262,Poliklinik Umum
+DS-0697,Amoxicillin 500mg,2025-05-04 11:35:02,27,RX-3294,Poliklinik Kandungan
+DS-0698,Amoxicillin 500mg,2024-11-26 18:49:49,3,RX-7163,Apotek Rawat Jalan
+DS-0699,Metformin 500mg,2024-07-30 00:45:50,28,RX-6977,Poliklinik Penyakit Dalam
+DS-0700,Atorvastatin 20mg,2024-03-07 12:33:51,30,RX-7317,IGD
+DS-0701,Omeprazole 20mg,2025-03-28 21:59:32,25,RX-7536,Apotek Rawat Jalan
+DS-0702,Ciprofloxacin 500mg,2025-01-15 06:25:26,9,RX-1222,Poliklinik Anak
+DS-0703,Diazepam 5mg,2024-04-21 07:06:16,18,RX-9438,Poliklinik Kandungan
+DS-0704,Metformin 500mg,2024-03-05 04:25:37,28,RX-6504,Poliklinik Kandungan
+DS-0705,Furosemide 40mg,2023-11-27 15:34:26,6,RX-2882,Poliklinik Bedah
+DS-0706,Salbutamol Inhaler,2023-07-25 23:14:55,3,RX-7976,Poliklinik Penyakit Dalam
+DS-0707,Insulin Glargine,2024-12-14 07:18:04,30,RX-3155,ICU
+DS-0708,Amoxicillin 500mg,2024-06-03 13:15:41,10,RX-5446,ICU
+DS-0709,Losartan 50mg,2023-08-15 03:36:55,2,RX-3697,IGD
+DS-0710,Metformin 500mg,2025-05-17 04:08:29,9,RX-7249,Rawat Inap
+DS-0711,Losartan 50mg,2025-03-02 01:45:50,23,RX-1825,Apotek Rawat Jalan
+DS-0712,Metformin 500mg,2023-07-31 14:58:06,6,RX-3329,Poliklinik Penyakit Dalam
+DS-0713,Salbutamol Inhaler,2023-12-15 14:09:36,3,RX-3374,Poliklinik Bedah
+DS-0714,Paracetamol 500mg,2023-11-10 19:16:21,27,RX-9631,Poliklinik Bedah
+DS-0715,Paracetamol 500mg,2024-05-10 20:52:12,11,RX-7008,Poliklinik Umum
+DS-0716,Paracetamol 500mg,2024-02-28 02:06:51,24,RX-9806,Poliklinik Bedah
+DS-0717,Ciprofloxacin 500mg,2024-11-28 23:22:41,29,RX-6442,Rawat Inap
+DS-0718,Paracetamol 500mg,2024-07-18 02:54:02,6,RX-6069,Poliklinik Penyakit Dalam
+DS-0719,Paracetamol 500mg,2024-06-27 09:26:47,22,RX-8221,Poliklinik Anak
+DS-0720,Omeprazole 20mg,2025-03-23 22:20:17,3,RX-9225,Poliklinik Penyakit Dalam
+DS-0721,Paracetamol 500mg,2025-02-03 14:18:27,17,RX-5609,Poliklinik Penyakit Dalam
+DS-0722,Insulin Glargine,2024-12-12 03:39:44,7,RX-6515,Apotek Rawat Jalan
+DS-0723,Omeprazole 20mg,2024-08-01 04:14:24,26,RX-4116,Poliklinik Umum
+DS-0724,Furosemide 40mg,2025-03-15 14:55:26,4,RX-1554,Rawat Inap
+DS-0725,Salbutamol Inhaler,2025-04-16 03:50:24,5,RX-8815,Apotek Rawat Jalan
+DS-0726,Furosemide 40mg,2023-06-22 16:14:27,5,RX-7221,ICU
+DS-0727,Salbutamol Inhaler,2023-09-07 12:31:11,2,RX-1643,IGD
+DS-0728,Ciprofloxacin 500mg,2025-02-05 09:26:01,5,RX-6813,Poliklinik Anak
+DS-0729,Atorvastatin 20mg,2024-04-18 00:16:57,21,RX-3332,Poliklinik Kandungan
+DS-0730,Furosemide 40mg,2024-07-23 13:02:58,2,RX-4754,Apotek Rawat Jalan
+DS-0731,Insulin Glargine,2025-05-11 17:37:41,9,RX-6397,Poliklinik Penyakit Dalam
+DS-0732,Ciprofloxacin 500mg,2023-06-17 01:43:13,13,RX-2487,Poliklinik Anak
+DS-0733,Amoxicillin 500mg,2023-08-09 03:30:24,14,RX-5366,ICU
+DS-0734,Furosemide 40mg,2025-05-06 05:16:46,5,RX-2486,Poliklinik Kandungan
+DS-0735,Salbutamol Inhaler,2023-08-09 21:12:02,5,RX-7722,Poliklinik Umum
+DS-0736,Amoxicillin 500mg,2025-02-05 20:46:22,3,RX-9401,ICU
+DS-0737,Metformin 500mg,2025-01-27 07:56:04,9,RX-9493,ICU
+DS-0738,Insulin Glargine,2023-07-13 02:33:29,28,RX-9219,Apotek Rawat Jalan
+DS-0739,Insulin Glargine,2024-11-05 23:18:29,11,RX-5860,ICU
+DS-0740,Paracetamol 500mg,2024-12-11 21:50:36,11,RX-6246,Apotek Rawat Jalan
+DS-0741,Furosemide 40mg,2023-07-03 02:02:32,24,RX-8104,Apotek Rawat Jalan
+DS-0742,Metformin 500mg,2024-06-11 09:16:32,10,RX-4222,Poliklinik Anak
+DS-0743,Diazepam 5mg,2024-11-09 23:29:49,27,RX-6849,Poliklinik Kandungan
+DS-0744,Omeprazole 20mg,2024-12-15 16:58:09,10,RX-6342,Poliklinik Umum
+DS-0745,Furosemide 40mg,2025-01-01 03:02:11,20,RX-3069,Poliklinik Anak
+DS-0746,Paracetamol 500mg,2023-07-02 03:15:45,20,RX-3956,Poliklinik Umum
+DS-0747,Diazepam 5mg,2023-09-06 09:14:43,14,RX-8171,IGD
+DS-0748,Omeprazole 20mg,2025-02-28 06:31:10,5,RX-8195,Poliklinik Anak
+DS-0749,Diazepam 5mg,2024-03-03 03:55:42,15,RX-3620,Poliklinik Kandungan
+DS-0750,Diazepam 5mg,2024-02-22 11:29:14,17,RX-4457,Rawat Inap
+DS-0751,Salbutamol Inhaler,2024-01-16 22:45:34,3,RX-3110,Poliklinik Anak
+DS-0752,Metformin 500mg,2023-08-04 11:45:30,2,RX-9195,Poliklinik Umum
+DS-0753,Ciprofloxacin 500mg,2025-03-15 20:35:06,25,RX-4614,Poliklinik Kandungan
+DS-0754,Ciprofloxacin 500mg,2025-03-15 03:48:34,20,RX-3024,Apotek Rawat Jalan
+DS-0755,Atorvastatin 20mg,2025-04-06 17:20:45,20,RX-6147,IGD
+DS-0756,Losartan 50mg,2024-12-05 09:39:45,28,RX-9549,Poliklinik Penyakit Dalam
+DS-0757,Amoxicillin 500mg,2024-08-12 15:37:05,23,RX-2815,Poliklinik Penyakit Dalam
+DS-0758,Ciprofloxacin 500mg,2023-11-13 17:17:20,3,RX-9243,Poliklinik Bedah
+DS-0759,Diazepam 5mg,2023-08-06 22:13:45,19,RX-3352,Poliklinik Umum
+DS-0760,Salbutamol Inhaler,2023-08-02 05:23:49,4,RX-2149,Apotek Rawat Jalan
+DS-0761,Omeprazole 20mg,2024-02-06 18:59:32,15,RX-7615,Poliklinik Penyakit Dalam
+DS-0762,Insulin Glargine,2023-06-14 21:31:42,11,RX-9419,Poliklinik Anak
+DS-0763,Diazepam 5mg,2025-04-01 15:33:45,25,RX-6214,Poliklinik Anak
+DS-0764,Atorvastatin 20mg,2025-02-21 16:22:12,9,RX-4954,Apotek Rawat Jalan
+DS-0765,Ciprofloxacin 500mg,2024-05-07 21:57:17,29,RX-2868,Poliklinik Anak
+DS-0766,Diazepam 5mg,2025-01-05 05:26:03,7,RX-9128,Rawat Inap
+DS-0767,Losartan 50mg,2023-11-20 15:52:11,5,RX-9341,Rawat Inap
+DS-0768,Paracetamol 500mg,2024-04-06 01:00:36,26,RX-6407,Poliklinik Umum
+DS-0769,Omeprazole 20mg,2024-04-13 14:54:48,12,RX-8095,Apotek Rawat Jalan
+DS-0770,Metformin 500mg,2023-11-05 22:08:20,20,RX-4931,Poliklinik Kandungan
+DS-0771,Omeprazole 20mg,2024-03-03 14:15:32,3,RX-1848,ICU
+DS-0772,Omeprazole 20mg,2025-03-04 07:14:21,10,RX-4825,Poliklinik Penyakit Dalam
+DS-0773,Amoxicillin 500mg,2024-01-31 13:37:37,10,RX-8389,Apotek Rawat Jalan
+DS-0774,Amoxicillin 500mg,2023-08-15 09:26:24,14,RX-7874,Rawat Inap
+DS-0775,Insulin Glargine,2023-07-27 08:08:06,21,RX-7301,Poliklinik Bedah
+DS-0776,Losartan 50mg,2025-02-02 19:26:50,10,RX-6918,Apotek Rawat Jalan
+DS-0777,Metformin 500mg,2024-11-12 08:36:41,22,RX-7752,Poliklinik Bedah
+DS-0778,Paracetamol 500mg,2024-06-23 23:18:13,28,RX-1770,Poliklinik Kandungan
+DS-0779,Paracetamol 500mg,2024-01-31 22:38:32,10,RX-2664,Apotek Rawat Jalan
+DS-0780,Insulin Glargine,2023-11-11 17:53:17,9,RX-7934,ICU
+DS-0781,Metformin 500mg,2023-08-10 00:07:00,24,RX-9266,IGD
+DS-0782,Metformin 500mg,2023-08-24 14:42:18,30,RX-4679,Poliklinik Umum
+DS-0783,Amoxicillin 500mg,2023-09-08 11:43:30,12,RX-8165,Poliklinik Kandungan
+DS-0784,Furosemide 40mg,2023-12-22 05:13:52,5,RX-3490,Poliklinik Penyakit Dalam
+DS-0785,Losartan 50mg,2025-05-15 08:16:48,3,RX-6265,Poliklinik Penyakit Dalam
+DS-0786,Losartan 50mg,2024-01-06 19:01:24,20,RX-3938,IGD
+DS-0787,Paracetamol 500mg,2024-12-24 23:02:35,12,RX-4531,Poliklinik Penyakit Dalam
+DS-0788,Salbutamol Inhaler,2025-05-01 19:05:40,2,RX-1188,Poliklinik Kandungan
+DS-0789,Salbutamol Inhaler,2024-10-08 18:59:00,4,RX-7726,Poliklinik Anak
+DS-0790,Omeprazole 20mg,2024-07-05 02:31:31,7,RX-8260,Poliklinik Penyakit Dalam
+DS-0791,Insulin Glargine,2023-09-30 18:44:30,11,RX-1639,Rawat Inap
+DS-0792,Metronidazole 500mg,2023-10-19 09:37:10,29,RX-6633,ICU
+DS-0793,Metronidazole 500mg,2023-11-14 17:17:47,17,RX-3440,Poliklinik Bedah
+DS-0794,Diazepam 5mg,2023-06-24 00:57:00,5,RX-7858,Poliklinik Bedah
+DS-0795,Paracetamol 500mg,2023-08-05 21:37:22,20,RX-8699,IGD
+DS-0796,Salbutamol Inhaler,2024-09-08 11:20:19,3,RX-3676,Poliklinik Bedah
+DS-0797,Amoxicillin 500mg,2024-03-24 03:12:02,10,RX-8012,IGD
+DS-0798,Ciprofloxacin 500mg,2023-08-05 00:44:20,1,RX-9244,ICU
+DS-0799,Amoxicillin 500mg,2024-12-04 02:31:53,27,RX-3031,Rawat Inap
+DS-0800,Metformin 500mg,2024-03-28 02:19:06,17,RX-2559,ICU
+DS-0801,Losartan 50mg,2025-04-09 20:40:46,10,RX-4836,Poliklinik Umum
+DS-0802,Furosemide 40mg,2023-09-07 10:49:18,7,RX-5453,Poliklinik Umum
+DS-0803,Salbutamol Inhaler,2025-03-30 01:32:33,5,RX-8438,ICU
+DS-0804,Atorvastatin 20mg,2024-01-01 10:34:55,15,RX-9046,Poliklinik Bedah
+DS-0805,Ciprofloxacin 500mg,2025-01-28 17:25:45,1,RX-8332,Poliklinik Kandungan
+DS-0806,Omeprazole 20mg,2025-02-19 19:52:22,12,RX-4009,Poliklinik Anak
+DS-0807,Insulin Glargine,2024-04-28 06:24:19,29,RX-2576,Poliklinik Kandungan
+DS-0808,Ciprofloxacin 500mg,2025-04-29 01:45:04,14,RX-6686,Poliklinik Bedah
+DS-0809,Insulin Glargine,2023-11-07 21:19:50,9,RX-1489,ICU
+DS-0810,Insulin Glargine,2025-02-11 10:03:17,28,RX-1345,Poliklinik Bedah
+DS-0811,Ciprofloxacin 500mg,2024-09-21 00:55:14,26,RX-7515,Rawat Inap
+DS-0812,Losartan 50mg,2023-10-20 12:00:42,17,RX-9555,Poliklinik Penyakit Dalam
+DS-0813,Ciprofloxacin 500mg,2024-03-07 06:09:44,6,RX-3816,Poliklinik Kandungan
+DS-0814,Salbutamol Inhaler,2024-11-14 18:08:15,5,RX-9124,Rawat Inap
+DS-0815,Furosemide 40mg,2025-03-31 06:37:00,27,RX-1777,Poliklinik Penyakit Dalam
+DS-0816,Diazepam 5mg,2023-09-10 08:32:32,19,RX-6093,Poliklinik Kandungan
+DS-0817,Paracetamol 500mg,2024-02-28 07:04:48,7,RX-5004,Rawat Inap
+DS-0818,Salbutamol Inhaler,2024-07-25 22:24:12,2,RX-2497,Rawat Inap
+DS-0819,Metronidazole 500mg,2023-07-17 16:35:56,13,RX-7838,Poliklinik Anak
+DS-0820,Salbutamol Inhaler,2024-07-11 23:53:22,4,RX-2038,Apotek Rawat Jalan
+DS-0821,Metronidazole 500mg,2025-04-21 17:46:54,30,RX-2316,Poliklinik Kandungan
+DS-0822,Diazepam 5mg,2024-05-22 10:54:32,30,RX-4157,ICU
+DS-0823,Losartan 50mg,2024-02-08 14:52:33,20,RX-6108,Poliklinik Umum
+DS-0824,Insulin Glargine,2025-02-10 03:32:23,23,RX-6244,Poliklinik Umum
+DS-0825,Diazepam 5mg,2024-10-01 09:11:51,1,RX-7119,Rawat Inap
+DS-0826,Metformin 500mg,2025-04-26 00:55:07,15,RX-2065,ICU
+DS-0827,Paracetamol 500mg,2024-02-03 18:29:23,20,RX-4160,IGD
+DS-0828,Metformin 500mg,2024-10-24 04:32:55,3,RX-9816,Poliklinik Bedah
+DS-0829,Atorvastatin 20mg,2023-06-28 13:17:46,20,RX-5240,Apotek Rawat Jalan
+DS-0830,Paracetamol 500mg,2025-04-16 09:54:22,8,RX-4331,Poliklinik Umum
+DS-0831,Metformin 500mg,2024-09-27 07:19:51,11,RX-2256,Poliklinik Umum
+DS-0832,Losartan 50mg,2024-09-13 01:23:42,2,RX-7379,Poliklinik Anak
+DS-0833,Losartan 50mg,2024-06-19 22:11:34,4,RX-8858,Apotek Rawat Jalan
+DS-0834,Furosemide 40mg,2023-11-09 19:15:30,6,RX-9635,Poliklinik Bedah
+DS-0835,Furosemide 40mg,2024-10-27 20:10:20,16,RX-7577,Poliklinik Bedah
+DS-0836,Insulin Glargine,2024-09-10 15:43:45,13,RX-5616,Rawat Inap
+DS-0837,Metronidazole 500mg,2023-08-06 08:18:03,26,RX-4194,Poliklinik Kandungan
+DS-0838,Metronidazole 500mg,2024-05-03 11:29:58,29,RX-8261,IGD
+DS-0839,Furosemide 40mg,2024-07-03 02:49:52,17,RX-6057,Poliklinik Anak
+DS-0840,Furosemide 40mg,2024-06-08 01:22:07,7,RX-9742,Poliklinik Umum
+DS-0841,Salbutamol Inhaler,2023-12-10 03:15:06,4,RX-7520,Poliklinik Umum
+DS-0842,Amoxicillin 500mg,2024-05-02 18:36:10,26,RX-4969,Poliklinik Bedah
+DS-0843,Metformin 500mg,2023-06-25 09:26:29,24,RX-6066,Poliklinik Anak
+DS-0844,Salbutamol Inhaler,2024-12-23 20:27:19,2,RX-1548,Apotek Rawat Jalan
+DS-0845,Metronidazole 500mg,2024-10-08 09:25:19,29,RX-1490,IGD
+DS-0846,Furosemide 40mg,2023-12-22 07:00:53,2,RX-3591,ICU
+DS-0847,Ciprofloxacin 500mg,2024-01-18 15:36:12,6,RX-8705,Poliklinik Penyakit Dalam
+DS-0848,Salbutamol Inhaler,2024-03-21 08:04:10,1,RX-4979,Poliklinik Kandungan
+DS-0849,Amoxicillin 500mg,2024-12-25 20:58:14,17,RX-2179,Rawat Inap
+DS-0850,Atorvastatin 20mg,2024-12-25 16:52:08,27,RX-6066,Poliklinik Bedah
+DS-0851,Metronidazole 500mg,2024-09-05 09:25:10,9,RX-8929,Poliklinik Bedah
+DS-0852,Furosemide 40mg,2024-07-02 20:34:40,14,RX-5626,Rawat Inap
+DS-0853,Insulin Glargine,2024-10-03 07:08:06,8,RX-4975,ICU
+DS-0854,Omeprazole 20mg,2023-11-23 23:48:48,9,RX-2691,ICU
+DS-0855,Ciprofloxacin 500mg,2023-07-15 22:24:39,12,RX-5148,Apotek Rawat Jalan
+DS-0856,Salbutamol Inhaler,2024-04-10 20:04:30,5,RX-5933,Poliklinik Umum
+DS-0857,Metformin 500mg,2024-03-01 18:50:11,2,RX-8214,Poliklinik Bedah
+DS-0858,Furosemide 40mg,2023-08-24 08:47:00,13,RX-3649,Rawat Inap
+DS-0859,Diazepam 5mg,2025-01-23 17:14:52,28,RX-2738,Poliklinik Anak
+DS-0860,Metronidazole 500mg,2024-08-13 11:27:16,28,RX-3290,Poliklinik Bedah
+DS-0861,Metformin 500mg,2024-12-03 20:02:43,4,RX-1859,Rawat Inap
+DS-0862,Salbutamol Inhaler,2023-12-26 02:27:38,3,RX-8013,Apotek Rawat Jalan
+DS-0863,Insulin Glargine,2025-02-13 09:52:34,29,RX-7313,Poliklinik Umum
+DS-0864,Losartan 50mg,2025-02-18 05:29:41,16,RX-6727,ICU
+DS-0865,Salbutamol Inhaler,2023-09-03 04:36:06,4,RX-7634,Poliklinik Umum
+DS-0866,Omeprazole 20mg,2024-01-08 03:48:50,22,RX-3929,Rawat Inap
+DS-0867,Insulin Glargine,2024-06-28 09:58:50,30,RX-2921,ICU
+DS-0868,Insulin Glargine,2023-08-03 04:24:15,28,RX-1875,Rawat Inap
+DS-0869,Amoxicillin 500mg,2024-09-11 13:37:17,7,RX-8207,Poliklinik Penyakit Dalam
+DS-0870,Amoxicillin 500mg,2025-06-03 05:53:18,20,RX-1938,ICU
+DS-0871,Diazepam 5mg,2023-11-03 23:47:41,29,RX-9239,Apotek Rawat Jalan
+DS-0872,Atorvastatin 20mg,2023-08-12 16:21:31,14,RX-8083,ICU
+DS-0873,Amoxicillin 500mg,2025-04-18 17:22:32,26,RX-1428,Poliklinik Umum
+DS-0874,Ciprofloxacin 500mg,2024-02-19 03:06:08,19,RX-8381,Poliklinik Umum
+DS-0875,Furosemide 40mg,2023-10-20 13:07:20,25,RX-3820,ICU
+DS-0876,Metronidazole 500mg,2024-08-28 01:11:37,4,RX-6888,Poliklinik Bedah
+DS-0877,Amoxicillin 500mg,2024-08-28 19:06:35,15,RX-6291,Apotek Rawat Jalan
+DS-0878,Atorvastatin 20mg,2025-02-25 02:29:10,19,RX-7317,Apotek Rawat Jalan
+DS-0879,Salbutamol Inhaler,2024-11-23 09:31:17,5,RX-2972,Apotek Rawat Jalan
+DS-0880,Furosemide 40mg,2024-02-15 19:38:18,13,RX-2744,Poliklinik Umum
+DS-0881,Salbutamol Inhaler,2025-04-18 03:06:56,4,RX-6006,Poliklinik Umum
+DS-0882,Omeprazole 20mg,2025-01-28 22:28:40,23,RX-2562,IGD
+DS-0883,Atorvastatin 20mg,2024-12-23 23:58:35,2,RX-6142,Poliklinik Anak
+DS-0884,Losartan 50mg,2024-10-19 18:49:59,8,RX-9056,Poliklinik Bedah
+DS-0885,Metformin 500mg,2024-09-04 17:28:10,27,RX-5414,Apotek Rawat Jalan
+DS-0886,Insulin Glargine,2025-01-14 16:04:36,10,RX-5845,Poliklinik Penyakit Dalam
+DS-0887,Losartan 50mg,2024-12-18 03:48:30,26,RX-8058,Poliklinik Anak
+DS-0888,Salbutamol Inhaler,2025-04-05 23:37:21,1,RX-7232,Poliklinik Umum
+DS-0889,Salbutamol Inhaler,2025-01-12 09:38:08,3,RX-4093,Poliklinik Kandungan
+DS-0890,Diazepam 5mg,2024-02-10 14:46:23,13,RX-8350,Apotek Rawat Jalan
+DS-0891,Omeprazole 20mg,2025-01-31 12:43:33,24,RX-6570,Apotek Rawat Jalan
+DS-0892,Amoxicillin 500mg,2023-12-15 23:20:07,18,RX-3988,ICU
+DS-0893,Metformin 500mg,2025-04-08 12:49:41,9,RX-8009,Poliklinik Anak
+DS-0894,Atorvastatin 20mg,2024-07-01 07:34:47,22,RX-7523,Poliklinik Penyakit Dalam
+DS-0895,Amoxicillin 500mg,2023-07-18 01:17:07,24,RX-4921,Poliklinik Kandungan
+DS-0896,Diazepam 5mg,2023-09-30 18:17:39,30,RX-2843,Poliklinik Bedah
+DS-0897,Insulin Glargine,2023-07-11 06:59:05,20,RX-8409,ICU
+DS-0898,Furosemide 40mg,2024-02-15 21:01:34,2,RX-7322,Rawat Inap
+DS-0899,Atorvastatin 20mg,2024-04-16 11:34:21,10,RX-3440,Poliklinik Kandungan
+DS-0900,Ciprofloxacin 500mg,2024-10-08 22:36:12,27,RX-2698,Poliklinik Anak
+DS-0901,Salbutamol Inhaler,2024-05-04 00:11:10,1,RX-3430,ICU
+DS-0902,Metronidazole 500mg,2024-03-13 17:30:08,10,RX-3066,ICU
+DS-0903,Losartan 50mg,2025-05-27 05:48:44,14,RX-5772,Poliklinik Kandungan
+DS-0904,Ciprofloxacin 500mg,2025-05-29 01:24:40,14,RX-1859,ICU
+DS-0905,Amoxicillin 500mg,2024-10-22 14:08:34,15,RX-1522,Poliklinik Umum
+DS-0906,Paracetamol 500mg,2024-10-14 23:08:42,1,RX-4725,Poliklinik Anak
+DS-0907,Paracetamol 500mg,2025-06-06 00:06:04,4,RX-8804,Apotek Rawat Jalan
+DS-0908,Ciprofloxacin 500mg,2023-09-21 22:06:47,11,RX-5379,Rawat Inap
+DS-0909,Diazepam 5mg,2024-01-18 23:52:53,17,RX-4524,ICU
+DS-0910,Metronidazole 500mg,2023-07-15 02:02:35,29,RX-2625,Poliklinik Umum
+DS-0911,Salbutamol Inhaler,2023-11-16 12:34:00,5,RX-7348,Apotek Rawat Jalan
+DS-0912,Omeprazole 20mg,2023-07-26 09:57:33,9,RX-5822,Poliklinik Penyakit Dalam
+DS-0913,Diazepam 5mg,2024-03-13 21:40:56,20,RX-9715,Poliklinik Kandungan
+DS-0914,Paracetamol 500mg,2024-03-18 13:37:30,4,RX-9621,Poliklinik Anak
+DS-0915,Omeprazole 20mg,2025-04-09 14:57:02,5,RX-1782,IGD
+DS-0916,Omeprazole 20mg,2024-10-08 02:04:46,26,RX-2262,Poliklinik Penyakit Dalam
+DS-0917,Metformin 500mg,2025-02-08 01:53:17,27,RX-3384,Poliklinik Anak
+DS-0918,Insulin Glargine,2024-05-14 07:21:43,16,RX-2179,Apotek Rawat Jalan
+DS-0919,Losartan 50mg,2023-11-10 13:56:38,2,RX-2646,Rawat Inap
+DS-0920,Amoxicillin 500mg,2025-01-26 15:16:37,26,RX-2264,Apotek Rawat Jalan
+DS-0921,Paracetamol 500mg,2024-04-25 18:44:04,20,RX-3931,Poliklinik Kandungan
+DS-0922,Salbutamol Inhaler,2024-12-25 05:48:48,4,RX-1337,Poliklinik Kandungan
+DS-0923,Omeprazole 20mg,2024-08-02 12:00:45,5,RX-9474,Poliklinik Penyakit Dalam
+DS-0924,Salbutamol Inhaler,2024-12-18 15:16:22,3,RX-2179,Apotek Rawat Jalan
+DS-0925,Metronidazole 500mg,2024-02-19 17:57:46,4,RX-3397,Poliklinik Umum
+DS-0926,Diazepam 5mg,2024-02-12 01:01:27,25,RX-2714,Poliklinik Kandungan
+DS-0927,Losartan 50mg,2023-10-10 00:21:59,9,RX-2779,Poliklinik Penyakit Dalam
+DS-0928,Metformin 500mg,2023-08-14 15:41:29,4,RX-3597,Poliklinik Kandungan
+DS-0929,Atorvastatin 20mg,2024-07-09 10:17:21,27,RX-8668,Poliklinik Bedah
+DS-0930,Metformin 500mg,2025-05-05 00:08:40,11,RX-7777,Rawat Inap
+DS-0931,Diazepam 5mg,2024-09-25 20:18:27,26,RX-4901,Poliklinik Penyakit Dalam
+DS-0932,Losartan 50mg,2024-03-13 12:06:43,29,RX-3769,Poliklinik Penyakit Dalam
+DS-0933,Atorvastatin 20mg,2024-08-25 07:06:47,21,RX-3159,Poliklinik Penyakit Dalam
+DS-0934,Paracetamol 500mg,2024-11-22 16:43:59,21,RX-4147,IGD
+DS-0935,Losartan 50mg,2025-06-03 09:05:03,9,RX-2418,ICU
+DS-0936,Furosemide 40mg,2025-05-04 09:51:41,23,RX-4277,Poliklinik Anak
+DS-0937,Paracetamol 500mg,2024-10-22 09:48:57,30,RX-2193,Poliklinik Kandungan
+DS-0938,Diazepam 5mg,2023-06-23 05:40:39,2,RX-4727,Poliklinik Bedah
+DS-0939,Furosemide 40mg,2024-10-20 13:49:28,1,RX-2656,Poliklinik Anak
+DS-0940,Insulin Glargine,2024-01-20 10:40:54,20,RX-6946,Poliklinik Bedah
+DS-0941,Salbutamol Inhaler,2024-05-06 00:59:29,1,RX-2426,ICU
+DS-0942,Amoxicillin 500mg,2024-02-04 15:49:08,21,RX-6233,Poliklinik Umum
+DS-0943,Metronidazole 500mg,2024-05-28 09:50:02,23,RX-9149,Poliklinik Kandungan
+DS-0944,Furosemide 40mg,2024-03-01 09:06:40,30,RX-9668,Poliklinik Umum
+DS-0945,Insulin Glargine,2023-12-30 08:56:19,27,RX-9640,Poliklinik Kandungan
+DS-0946,Metformin 500mg,2024-12-26 14:18:58,21,RX-1374,Poliklinik Kandungan
+DS-0947,Metronidazole 500mg,2024-10-18 15:51:47,13,RX-1133,Apotek Rawat Jalan
+DS-0948,Ciprofloxacin 500mg,2025-05-11 09:31:37,15,RX-7803,Apotek Rawat Jalan
+DS-0949,Paracetamol 500mg,2024-10-19 10:48:44,11,RX-7964,Poliklinik Anak
+DS-0950,Salbutamol Inhaler,2024-02-04 08:17:32,3,RX-9158,Poliklinik Penyakit Dalam
+DS-0951,Atorvastatin 20mg,2024-12-29 11:35:35,12,RX-3302,ICU
+DS-0952,Paracetamol 500mg,2023-07-15 16:43:23,27,RX-6767,Poliklinik Umum
+DS-0953,Metformin 500mg,2023-12-03 17:36:33,11,RX-2881,Rawat Inap
+DS-0954,Amoxicillin 500mg,2024-03-05 22:28:11,2,RX-7683,Poliklinik Penyakit Dalam
+DS-0955,Atorvastatin 20mg,2025-02-09 19:25:56,30,RX-7420,Poliklinik Umum
+DS-0956,Amoxicillin 500mg,2025-03-02 05:36:12,12,RX-8680,Rawat Inap
+DS-0957,Paracetamol 500mg,2024-04-20 19:04:46,26,RX-6778,Poliklinik Kandungan
+DS-0958,Losartan 50mg,2024-10-29 11:00:32,13,RX-4836,ICU
+DS-0959,Insulin Glargine,2024-03-06 04:15:40,20,RX-3914,Poliklinik Bedah
+DS-0960,Losartan 50mg,2024-10-24 01:53:10,18,RX-3073,Poliklinik Anak
+DS-0961,Ciprofloxacin 500mg,2025-02-05 16:00:38,12,RX-1135,Poliklinik Umum
+DS-0962,Ciprofloxacin 500mg,2024-10-31 19:14:58,18,RX-1134,Apotek Rawat Jalan
+DS-0963,Metformin 500mg,2024-07-28 22:49:35,10,RX-9029,Poliklinik Umum
+DS-0964,Metronidazole 500mg,2023-11-07 08:41:38,20,RX-9878,Apotek Rawat Jalan
+DS-0965,Metronidazole 500mg,2023-10-12 05:04:39,13,RX-3234,Poliklinik Anak
+DS-0966,Paracetamol 500mg,2023-12-13 15:36:37,24,RX-1925,Poliklinik Bedah
+DS-0967,Metronidazole 500mg,2024-12-02 04:43:50,18,RX-4012,Poliklinik Penyakit Dalam
+DS-0968,Losartan 50mg,2024-03-14 20:02:17,4,RX-7135,IGD
+DS-0969,Diazepam 5mg,2024-06-06 18:54:03,6,RX-7963,ICU
+DS-0970,Salbutamol Inhaler,2024-04-03 21:25:49,3,RX-2112,Poliklinik Anak
+DS-0971,Salbutamol Inhaler,2025-04-08 09:22:05,5,RX-1220,ICU
+DS-0972,Insulin Glargine,2024-01-11 07:22:23,26,RX-2122,Poliklinik Kandungan
+DS-0973,Salbutamol Inhaler,2025-02-06 19:37:16,5,RX-4202,Poliklinik Bedah
+DS-0974,Metronidazole 500mg,2023-08-17 15:15:07,27,RX-8298,Rawat Inap
+DS-0975,Omeprazole 20mg,2024-09-10 15:48:14,30,RX-2810,Apotek Rawat Jalan
+DS-0976,Losartan 50mg,2024-04-05 00:35:37,10,RX-4861,Poliklinik Umum
+DS-0977,Paracetamol 500mg,2024-02-06 10:45:34,15,RX-5065,IGD
+DS-0978,Metformin 500mg,2025-04-14 11:17:58,20,RX-8316,Poliklinik Umum
+DS-0979,Omeprazole 20mg,2024-06-16 06:39:31,23,RX-9586,ICU
+DS-0980,Losartan 50mg,2025-05-24 04:58:12,21,RX-8758,Apotek Rawat Jalan
+DS-0981,Insulin Glargine,2024-11-20 16:59:40,12,RX-3869,Poliklinik Anak
+DS-0982,Amoxicillin 500mg,2023-07-30 05:28:48,11,RX-4541,ICU
+DS-0983,Diazepam 5mg,2024-03-03 08:07:02,5,RX-2199,Rawat Inap
+DS-0984,Furosemide 40mg,2023-10-08 04:38:57,7,RX-9014,Poliklinik Penyakit Dalam
+DS-0985,Metronidazole 500mg,2024-12-18 19:35:45,25,RX-5290,Poliklinik Umum
+DS-0986,Ciprofloxacin 500mg,2023-11-17 20:32:13,15,RX-9564,Poliklinik Anak
+DS-0987,Salbutamol Inhaler,2025-05-08 11:43:15,4,RX-4346,Poliklinik Penyakit Dalam
+DS-0988,Salbutamol Inhaler,2025-03-15 12:01:09,1,RX-1304,Apotek Rawat Jalan
+DS-0989,Ciprofloxacin 500mg,2024-12-26 08:30:01,11,RX-1848,Rawat Inap
+DS-0990,Metformin 500mg,2024-04-17 23:43:28,24,RX-3505,Poliklinik Umum
+DS-0991,Atorvastatin 20mg,2025-05-14 09:07:16,2,RX-2477,IGD
+DS-0992,Salbutamol Inhaler,2024-09-16 16:49:22,2,RX-3364,Poliklinik Umum
+DS-0993,Furosemide 40mg,2025-05-31 19:27:48,20,RX-9905,Apotek Rawat Jalan
+DS-0994,Salbutamol Inhaler,2023-12-27 16:26:46,3,RX-8133,IGD
+DS-0995,Diazepam 5mg,2025-05-22 19:18:32,10,RX-2148,Rawat Inap
+DS-0996,Furosemide 40mg,2025-03-22 04:38:59,29,RX-5563,Poliklinik Bedah
+DS-0997,Ciprofloxacin 500mg,2023-12-17 02:29:06,16,RX-1417,Poliklinik Bedah
+DS-0998,Salbutamol Inhaler,2023-11-04 01:32:41,4,RX-4429,Poliklinik Kandungan
+DS-0999,Atorvastatin 20mg,2024-05-26 22:19:38,25,RX-9139,Poliklinik Bedah
+DS-1000,Losartan 50mg,2024-05-24 11:40:24,24,RX-9887,Apotek Rawat Jalan
