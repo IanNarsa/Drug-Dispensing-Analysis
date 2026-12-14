@@ -10,6 +10,9 @@ Analisis dilakukan untuk mengeksplorasi pola pengeluaran obat, volume transaksi,
 
 Fokus utama proyek ini adalah mendemonstrasikan alur kerja analisis data, mulai dari persiapan data, validasi, eksplorasi, interpretasi hasil, hingga penyusunan insight dan rekomendasi bisnis.
 
+>💡 Insight temuan utama, serta rekomendasi bisnis dari analisis ini dapat dilihat pada dokumen presentasi berikut:<br/>
+>📄 [Analisis Dispensing Obat Manajemen Rumah Sakit (PDF)](https://drive.google.com/file/d/14eTN0gsn1Crsw4fdiL6AOBQdyhIf79XN/view?usp=sharing)
+
 ## 2. Latar Belakang Bisnis
 
 Instalasi farmasi rumah sakit menangani berbagai jenis obat yang didistribusikan ke sejumlah unit pelayanan.
